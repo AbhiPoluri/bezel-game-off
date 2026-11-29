@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "name": "Fire Cabinet",
+ "kind": "prop",
+ "seed": 507,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 150,
+  "budget": 800,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "box",
+   "shape": "box",
+   "size": [
+    0.8,
+    1.0,
+    0.25
+   ],
+   "position": [
+    0,
+    0.5,
+    0.125
+   ],
+   "color": "#a8231a",
+   "bevel": 0.02,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.8, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.9); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "glass",
+   "shape": "box",
+   "size": [
+    0.62,
+    0.5,
+    0.02
+   ],
+   "position": [
+    0,
+    0.62,
+    0.26
+   ],
+   "color": "#22282c",
+   "paint": "return { color: base, roughness: 0.05, metalness: 0.3 }"
+  },
+  {
+   "name": "reel",
+   "shape": "cylinder",
+   "size": [
+    0.4,
+    0.12,
+    0.4
+   ],
+   "position": [
+    0,
+    0.62,
+    0.18
+   ],
+   "color": "#c23a22",
+   "detail": 16,
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stripe",
+   "shape": "box",
+   "size": [
+    0.8,
+    0.08,
+    0.02
+   ],
+   "position": [
+    0,
+    0.2,
+    0.26
+   ],
+   "color": "#f2c014",
+   "paint": "const d = s.stripes(x * size[0] + y * size[1] + z * size[2], 0.35, 0.5); const w = s.worn(x * size[0], y * size[1], z * size[2], 9, 1.0); let c = d > 0.5 ? s.rgb('#f2c014') : s.rgb('#16171a'); c = s.blend(c, s.rgb('#5a5650'), w * 0.6); return { color: c, roughness: 0.7, bump: -w * 0.0015 }"
+  }
+ ]
+}

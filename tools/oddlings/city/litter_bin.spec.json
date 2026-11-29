@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "name": "Litter Bin",
+ "kind": "prop",
+ "seed": 503,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 120,
+  "budget": 600,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "can",
+   "shape": "cylinder",
+   "size": [
+    0.48,
+    0.8,
+    0.48
+   ],
+   "position": [
+    0,
+    0.4,
+    0
+   ],
+   "color": "#3d4a45",
+   "detail": 18,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.4, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "lid",
+   "shape": "cylinder",
+   "size": [
+    0.52,
+    0.06,
+    0.52
+   ],
+   "position": [
+    0,
+    0.83,
+    0
+   ],
+   "color": "#2a2f2d",
+   "detail": 18
+  },
+  {
+   "name": "slot",
+   "shape": "cylinder",
+   "size": [
+    0.3,
+    0.03,
+    0.3
+   ],
+   "position": [
+    0,
+    0.87,
+    0
+   ],
+   "color": "#0b0c0c",
+   "detail": 14
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/dims/dim_layer.gd" id="2_dl"]
+[ext_resource type="Script" path="res://scripts/trigger.gd" id="3_tr"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="4_pl"]
+
+[node name="TestLevel" type="Node3D"]
+script = ExtResource("1_level")
+kill_y = -51.5
+
+[node name="Common" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = -1
+
+[node name="start_floor" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -0.5, -17)
+size = Vector3(12, 1, 46)
+
+[node name="stair_up" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.15, -8)
+size = Vector3(3, 0.3, 0.6)
+
+[node name="stair_up_2" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.3, -8.6)
+size = Vector3(3, 0.6, 0.6)
+
+[node name="stair_up_3" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.45, -9.2)
+size = Vector3(3, 0.9, 0.6)
+
+[node name="stair_up_4" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.6, -9.8)
+size = Vector3(3, 1.2, 0.6)
+
+[node name="stair_ledge" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.6, -12)
+size = Vector3(3, 1.2, 3.8)
+
+[node name="stair_down" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.45, -14.2)
+size = Vector3(3, 0.9, 0.6)
+
+[node name="stair_down_2" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.3, -14.8)
+size = Vector3(3, 0.6, 0.6)
+
+[node name="stair_down_3" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, 0.15, -15.4)
+size = Vector3(3, 0.3, 0.6)
+
+[node name="stair_side" type="CSGBox3D" parent="Common"]
+position = Vector3(8.5, -0.5, -17)
+size = Vector3(5, 1, 46)
+
+[node name="side_wall" type="CSGBox3D" parent="Common"]
+position = Vector3(11.5, 2, -17)
+size = Vector3(1, 4, 46)
+
+[node name="side_wall_l" type="CSGBox3D" parent="Common"]
+position = Vector3(-6.5, 1, -17)
+size = Vector3(1, 2, 46)
+
+[node name="ramp1" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -4.2088, -57.396)
+rotation = Vector3(-0.2094, 0, 0)
+size = Vector3(12, 1, 35.7819)
+
+[node name="island" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -7.9395, -111.5)
+size = Vector3(18, 1, 33)
+
+[node name="ramp2" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -10.5855, -140.396)
+rotation = Vector3(-0.2094, 0, 0)
+size = Vector3(10, 1, 25.5585)
+
+[node name="plat_c" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -20.2804, -209.5)
+size = Vector3(14, 1, 13)
+
+[node name="ramp3" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -27.1375, -238.3538)
+rotation = Vector3(-0.2967, 0, 0)
+size = Vector3(14, 1, 47.0561)
+
+[node name="runout" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -34.0383, -283)
+size = Vector3(16, 1, 44)
+
+[node name="Still" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 0
+
+[node name="tower_step" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -7.2895, -114)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_2" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -6.9895, -114.8)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_3" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -6.6895, -115.6)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_4" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -6.3895, -116.4)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_5" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -6.0895, -117.2)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_6" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -5.7895, -118)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_7" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -5.4895, -118.8)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower_step_8" type="CSGBox3D" parent="Still"]
+position = Vector3(-2.5, -5.1895, -119.6)
+size = Vector3(3, 0.3, 0.8)
+
+[node name="tower" type="CSGBox3D" parent="Still"]
+position = Vector3(-5.5, -6.1895, -118)
+size = Vector3(5, 2.5, 5)
+
+[node name="wall" type="CSGBox3D" parent="Still"]
+position = Vector3(0, -28.5383, -271)
+size = Vector3(16, 10, 1)
+
+[node name="Drift" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 1
+
+[node name="bridge_drift" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -7.9395, -85)
+size = Vector3(6, 1, 20)
+
+[node name="chute" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -14.3026, -160.4304)
+rotation = Vector3(-0.1396, 0, 0)
+size = Vector3(5, 1, 15.1474)
+
+[node name="chute_2" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -16.8323, -178.4304)
+rotation = Vector3(-0.1396, 0, 0)
+size = Vector3(5, 1, 15.1474)
+
+[node name="chute_3" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -19.2918, -195.9304)
+rotation = Vector3(-0.1396, 0, 0)
+size = Vector3(5, 1, 14.1376)
+
+[node name="chute_rail" type="CSGBox3D" parent="Drift"]
+position = Vector3(-2.75, -15.9669, -178)
+rotation = Vector3(-0.1396, 0, 0)
+size = Vector3(0.3, 0.6, 50)
+
+[node name="chute_rail_2" type="CSGBox3D" parent="Drift"]
+position = Vector3(2.75, -15.9669, -178)
+rotation = Vector3(-0.1396, 0, 0)
+size = Vector3(0.3, 0.6, 50)
+
+[node name="wall_2" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -28.5383, -271)
+size = Vector3(16, 10, 1)
+
+[node name="Rush" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 2
+
+[node name="Redline" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 3
+
+[node name="Triggers" type="Node3D" parent="."]
+
+[node name="cp_start" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, 0)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(6, 3, 6)
+dim = -1
+
+[node name="cp_island" type="Node3D" parent="Triggers"]
+position = Vector3(4, -7.4395, -100)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(5, 3, 4)
+dim = -1
+
+[node name="key" type="Node3D" parent="Triggers"]
+position = Vector3(-5.5, -4.9395, -118)
+script = ExtResource("3_tr")
+kind = "key"
+size = Vector3(2, 2.5, 2)
+dim = 0
+
+[node name="cp_c" type="Node3D" parent="Triggers"]
+position = Vector3(0, -19.7804, -208)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(6, 3, 4)
+dim = -1
+
+[node name="secret_redline" type="Node3D" parent="Triggers"]
+position = Vector3(0, -33.5383, -264)
+script = ExtResource("3_tr")
+kind = "secret"
+size = Vector3(3, 3, 3)
+dim = 3
+
+[node name="goal" type="Node3D" parent="Triggers"]
+position = Vector3(0, -33.5383, -297)
+script = ExtResource("3_tr")
+kind = "goal"
+size = Vector3(6, 6, 2)
+dim = -1
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, 0.05, 2)
+
+[node name="Player" parent="." instance=ExtResource("4_pl")]
+position = Vector3(0, 0.05, 2)

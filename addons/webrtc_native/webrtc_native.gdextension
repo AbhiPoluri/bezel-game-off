@@ -1,0 +1,14 @@
+[configuration]
+
+entry_symbol = "webrtc_extension_init"
+compatibility_minimum = 4.3
+
+exclude_tags = ["web", "no-webrtc"]
+
+[libraries]
+
+; Only the editor's (Mac) build is loaded at start. The desktop client loads its system's library
+; itself, and only when co-op opens (scripts/net/client.gd, ensure_webrtc): loaded at start on
+; Windows it corrupted memory and the game crashed going to the main menu and on quit (owner
+; 2026-11-23; loaded later, the same runs were clean).
+macos.debug = "lib/libwebrtc_native.macos.template_debug.universal.framework"

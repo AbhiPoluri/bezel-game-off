@@ -1,0 +1,1190 @@
+{
+ "version": 1,
+ "name": "Courier Arm R",
+ "kind": "prop",
+ "seed": 2026,
+ "scale": 1,
+ "joints": [
+  {
+   "name": "RightUpperArm",
+   "at": [
+    -0.27,
+    1.42,
+    0
+   ],
+   "binds": [
+    "shoulder-puff-r",
+    "sleeve-upper-r"
+   ]
+  },
+  {
+   "name": "RightLowerArm",
+   "parent": "RightUpperArm",
+   "at": [
+    -0.56,
+    1.42,
+    0
+   ],
+   "binds": [
+    "elbow-pad-r",
+    "sleeve-lower-r",
+    "gauntlet-r",
+    "gauntlet-rim-r",
+    "gauntlet-band-r",
+    "gauntlet-light-r"
+   ]
+  },
+  {
+   "name": "RightHand",
+   "parent": "RightLowerArm",
+   "at": [
+    -0.8300000000000001,
+    1.42,
+    0
+   ],
+   "binds": [
+    "palm-r",
+    "hand-plate-r",
+    "hand-light-r",
+    "knuckle-bar-r"
+   ]
+  },
+  {
+   "name": "RightIndexProximal",
+   "parent": "RightHand",
+   "at": [
+    -0.935,
+    1.42,
+    0.045
+   ],
+   "binds": [
+    "index-0-r",
+    "index-0-joint-r"
+   ]
+  },
+  {
+   "name": "RightIndexIntermediate",
+   "parent": "RightIndexProximal",
+   "at": [
+    -0.9850000000000001,
+    1.42,
+    0.045
+   ],
+   "binds": [
+    "index-1-r",
+    "index-1-joint-r"
+   ]
+  },
+  {
+   "name": "RightIndexDistal",
+   "parent": "RightIndexIntermediate",
+   "at": [
+    -1.0210000000000001,
+    1.42,
+    0.045
+   ],
+   "binds": [
+    "index-2-r",
+    "index-2-joint-r",
+    "index-2-pad-r"
+   ]
+  },
+  {
+   "name": "RightMiddleProximal",
+   "parent": "RightHand",
+   "at": [
+    -0.935,
+    1.42,
+    0.015
+   ],
+   "binds": [
+    "middle-0-r",
+    "middle-0-joint-r"
+   ]
+  },
+  {
+   "name": "RightMiddleIntermediate",
+   "parent": "RightMiddleProximal",
+   "at": [
+    -0.9900000000000001,
+    1.42,
+    0.015
+   ],
+   "binds": [
+    "middle-1-r",
+    "middle-1-joint-r"
+   ]
+  },
+  {
+   "name": "RightMiddleDistal",
+   "parent": "RightMiddleIntermediate",
+   "at": [
+    -1.028,
+    1.42,
+    0.015
+   ],
+   "binds": [
+    "middle-2-r",
+    "middle-2-joint-r",
+    "middle-2-pad-r"
+   ]
+  },
+  {
+   "name": "RightRingProximal",
+   "parent": "RightHand",
+   "at": [
+    -0.935,
+    1.42,
+    -0.015
+   ],
+   "binds": [
+    "ring-0-r",
+    "ring-0-joint-r"
+   ]
+  },
+  {
+   "name": "RightRingIntermediate",
+   "parent": "RightRingProximal",
+   "at": [
+    -0.9860000000000001,
+    1.42,
+    -0.015
+   ],
+   "binds": [
+    "ring-1-r",
+    "ring-1-joint-r"
+   ]
+  },
+  {
+   "name": "RightRingDistal",
+   "parent": "RightRingIntermediate",
+   "at": [
+    -1.022,
+    1.42,
+    -0.015
+   ],
+   "binds": [
+    "ring-2-r",
+    "ring-2-joint-r",
+    "ring-2-pad-r"
+   ]
+  },
+  {
+   "name": "RightLittleProximal",
+   "parent": "RightHand",
+   "at": [
+    -0.935,
+    1.42,
+    -0.043
+   ],
+   "binds": [
+    "little-0-r",
+    "little-0-joint-r"
+   ]
+  },
+  {
+   "name": "RightLittleIntermediate",
+   "parent": "RightLittleProximal",
+   "at": [
+    -0.9770000000000001,
+    1.42,
+    -0.043
+   ],
+   "binds": [
+    "little-1-r",
+    "little-1-joint-r"
+   ]
+  },
+  {
+   "name": "RightLittleDistal",
+   "parent": "RightLittleIntermediate",
+   "at": [
+    -1.0070000000000001,
+    1.42,
+    -0.043
+   ],
+   "binds": [
+    "little-2-r",
+    "little-2-joint-r",
+    "little-2-pad-r"
+   ]
+  },
+  {
+   "name": "RightThumbMetacarpal",
+   "parent": "RightHand",
+   "at": [
+    -0.8550000000000001,
+    1.41,
+    0.062
+   ],
+   "binds": [
+    "thumb-0-r",
+    "thumb-0-joint-r"
+   ]
+  },
+  {
+   "name": "RightThumbProximal",
+   "parent": "RightThumbMetacarpal",
+   "at": [
+    -0.8789521435216741,
+    1.404251485554798,
+    0.10319768685727923
+   ],
+   "binds": [
+    "thumb-1-r",
+    "thumb-1-joint-r"
+   ]
+  },
+  {
+   "name": "RightThumbDistal",
+   "parent": "RightThumbProximal",
+   "at": [
+    -0.9085171661457614,
+    1.3998200524190925,
+    0.13125605169917576
+   ],
+   "binds": [
+    "thumb-2-r",
+    "thumb-2-joint-r",
+    "thumb-pad-r"
+   ]
+  }
+ ],
+ "surface": {
+  "blend": 0.008,
+  "detail": 512,
+  "budget": 7000,
+  "crease": 50
+ },
+ "parts": [
+  {
+   "shape": "sphere",
+   "size": [
+    0.24,
+    0.24,
+    0.24
+   ],
+   "position": [
+    -0.28,
+    1.43,
+    0
+   ],
+   "color": "#ff6a1a",
+   "material": "cloth",
+   "paint": "const b = s.stripes(x, 0.075, 0.82); return { color: s.shade(base, 0.86 + 0.14 * b), bump: b * 0.007, roughness: 0.8 }",
+   "name": "shoulder-puff-r"
+  },
+  {
+   "shape": "limb",
+   "from": [
+    -0.31,
+    1.42,
+    0
+   ],
+   "to": [
+    -0.53,
+    1.42,
+    0
+   ],
+   "radius": 0.088,
+   "taper": 0.9,
+   "color": "#ff6a1a",
+   "material": "cloth",
+   "paint": "const b = s.stripes(x, 0.075, 0.82); return { color: s.shade(base, 0.86 + 0.14 * b), bump: b * 0.007, roughness: 0.8 }",
+   "name": "sleeve-upper-r"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "position": [
+    -0.5650000000000001,
+    1.428,
+    -0.01
+   ],
+   "color": "#2a2e38",
+   "material": {
+    "roughness": 0.7
+   },
+   "name": "elbow-pad-r"
+  },
+  {
+   "shape": "limb",
+   "from": [
+    -0.5900000000000001,
+    1.42,
+    0
+   ],
+   "to": [
+    -0.7200000000000001,
+    1.42,
+    0
+   ],
+   "radius": 0.08,
+   "taper": 0.88,
+   "color": "#ff6a1a",
+   "material": "cloth",
+   "paint": "const b = s.stripes(x, 0.075, 0.82); return { color: s.shade(base, 0.86 + 0.14 * b), bump: b * 0.007, roughness: 0.8 }",
+   "name": "sleeve-lower-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.2,
+    0.16,
+    0.2
+   ],
+   "position": [
+    -0.76,
+    1.42,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    90
+   ],
+   "taper": 0.82,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.45
+   },
+   "detail": 16,
+   "name": "gauntlet-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.215,
+    0.025,
+    0.215
+   ],
+   "position": [
+    -0.682,
+    1.42,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    90
+   ],
+   "color": "#1c1f26",
+   "detail": 16,
+   "name": "gauntlet-rim-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.18,
+    0.018,
+    0.18
+   ],
+   "position": [
+    -0.795,
+    1.42,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    90
+   ],
+   "color": "#1c1f26",
+   "detail": 16,
+   "name": "gauntlet-band-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.012,
+    0.03
+   ],
+   "position": [
+    -0.7500000000000001,
+    1.505,
+    0
+   ],
+   "bevel": 0.004,
+   "color": "#6ff3ff",
+   "material": {
+    "emissive": "#6ff3ff",
+    "emissiveStrength": 2.5
+   },
+   "name": "gauntlet-light-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.093,
+    0.058,
+    0.142
+   ],
+   "position": [
+    -0.8772500000000001,
+    1.42,
+    0
+   ],
+   "bevel": 0.012,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.45
+   },
+   "name": "palm-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.075,
+    0.014,
+    0.1
+   ],
+   "position": [
+    -0.8772500000000001,
+    1.454,
+    0
+   ],
+   "bevel": 0.005,
+   "color": "#1c1f26",
+   "name": "hand-plate-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.032,
+    0.008,
+    0.032
+   ],
+   "position": [
+    -0.8772500000000001,
+    1.4629999999999999,
+    0
+   ],
+   "bevel": 0.003,
+   "color": "#6ff3ff",
+   "material": {
+    "emissive": "#6ff3ff",
+    "emissiveStrength": 2.5
+   },
+   "name": "hand-light-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.03,
+    0.15,
+    0.03
+   ],
+   "position": [
+    -0.935,
+    1.42,
+    0
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "knuckle-bar-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04000000000000001,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -0.9620000000000001,
+    1.42,
+    0.045
+   ],
+   "bevel": 0.006,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "index-0-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -0.935,
+    1.42,
+    0.045
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "index-0-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0288,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -1.0050000000000001,
+    1.42,
+    0.045
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "index-1-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -0.9850000000000001,
+    1.42,
+    0.045
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "index-1-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.024800000000000003,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -1.0385000000000002,
+    1.42,
+    0.045
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "index-2-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -1.0210000000000001,
+    1.42,
+    0.045
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "index-2-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0186,
+    0.01,
+    0.025419999999999998
+   ],
+   "position": [
+    -1.0402200000000001,
+    1.405,
+    0.045
+   ],
+   "bevel": 0.003,
+   "color": "#ff6a1a",
+   "name": "index-2-pad-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.044000000000000004,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -0.9645,
+    1.42,
+    0.015
+   ],
+   "bevel": 0.006,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "middle-0-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -0.935,
+    1.42,
+    0.015
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "middle-0-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0304,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -1.0110000000000001,
+    1.42,
+    0.015
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "middle-1-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -0.9900000000000001,
+    1.42,
+    0.015
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "middle-1-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0256,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -1.046,
+    1.42,
+    0.015
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "middle-2-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -1.028,
+    1.42,
+    0.015
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "middle-2-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0192,
+    0.01,
+    0.025419999999999998
+   ],
+   "position": [
+    -1.04784,
+    1.405,
+    0.015
+   ],
+   "bevel": 0.003,
+   "color": "#ff6a1a",
+   "name": "middle-2-pad-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0408,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -0.9625,
+    1.42,
+    -0.015
+   ],
+   "bevel": 0.006,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "ring-0-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -0.935,
+    1.42,
+    -0.015
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "ring-0-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0288,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -1.006,
+    1.42,
+    -0.015
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "ring-1-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -0.9860000000000001,
+    1.42,
+    -0.015
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "ring-1-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.024,
+    0.036,
+    0.031
+   ],
+   "position": [
+    -1.039,
+    1.42,
+    -0.015
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "ring-2-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.043399999999999994,
+    0.034
+   ],
+   "position": [
+    -1.022,
+    1.42,
+    -0.015
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "ring-2-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.018,
+    0.01,
+    0.025419999999999998
+   ],
+   "position": [
+    -1.0406,
+    1.405,
+    -0.015
+   ],
+   "bevel": 0.003,
+   "color": "#ff6a1a",
+   "name": "ring-2-pad-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.033600000000000005,
+    0.036,
+    0.027
+   ],
+   "position": [
+    -0.9580000000000001,
+    1.42,
+    -0.043
+   ],
+   "bevel": 0.006,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "little-0-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.0378,
+    0.034
+   ],
+   "position": [
+    -0.935,
+    1.42,
+    -0.043
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "little-0-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.024,
+    0.036,
+    0.027
+   ],
+   "position": [
+    -0.9940000000000001,
+    1.42,
+    -0.043
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "little-1-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.0378,
+    0.034
+   ],
+   "position": [
+    -0.9770000000000001,
+    1.42,
+    -0.043
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "little-1-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0208,
+    0.036,
+    0.027
+   ],
+   "position": [
+    -1.022,
+    1.42,
+    -0.043
+   ],
+   "bevel": 0.006,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "little-2-r"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.034,
+    0.0378,
+    0.034
+   ],
+   "position": [
+    -1.0070000000000001,
+    1.42,
+    -0.043
+   ],
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "color": "#1c1f26",
+   "detail": 10,
+   "name": "little-2-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0156,
+    0.01,
+    0.02214
+   ],
+   "position": [
+    -1.02312,
+    1.405,
+    -0.043
+   ],
+   "bevel": 0.003,
+   "color": "#ff6a1a",
+   "name": "little-2-pad-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.038400000000000004,
+    0.038,
+    0.038
+   ],
+   "position": [
+    -0.8669760717608371,
+    1.407125742777399,
+    0.08259884342863962
+   ],
+   "rotation": [
+    0,
+    239.82647997035568,
+    6.878293119107729
+   ],
+   "bevel": 0.007,
+   "color": "#5a6170",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "thumb-0-r"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.044,
+    0.044,
+    0.044
+   ],
+   "position": [
+    -0.8550000000000001,
+    1.41,
+    0.062
+   ],
+   "color": "#1c1f26",
+   "name": "thumb-0-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.0328,
+    0.038,
+    0.038
+   ],
+   "position": [
+    -0.8937346548337177,
+    1.4020357689869454,
+    0.1172268692782275
+   ],
+   "rotation": [
+    0,
+    223.502249312489,
+    6.204863044828148
+   ],
+   "bevel": 0.007,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "thumb-1-r"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.044,
+    0.044,
+    0.044
+   ],
+   "position": [
+    -0.8789521435216741,
+    1.404251485554798,
+    0.10319768685727923
+   ],
+   "color": "#1c1f26",
+   "name": "thumb-1-joint-r"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.028000000000000004,
+    0.038,
+    0.038
+   ],
+   "position": [
+    -0.9236421760725497,
+    1.398219062715366,
+    0.1399117380776852
+   ],
+   "rotation": [
+    0,
+    209.7814879277899,
+    5.249051055653777
+   ],
+   "bevel": 0.007,
+   "color": "#8a93a3",
+   "material": {
+    "preset": "steel",
+    "roughness": 0.5
+   },
+   "name": "thumb-2-r"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.044,
+    0.044,
+    0.044
+   ],
+   "position": [
+    -0.9085171661457614,
+    1.3998200524190925,
+    0.13125605169917576
+   ],
+   "color": "#1c1f26",
+   "name": "thumb-2-joint-r"
+  },
+  {
+   "shape": "sphere",
+   "size": [
+    0.02,
+    0.012,
+    0.02
+   ],
+   "position": [
+    -0.9387671859993382,
+    1.3846180730116393,
+    0.14856742445619467
+   ],
+   "color": "#ff6a1a",
+   "name": "thumb-pad-r"
+  }
+ ]
+}

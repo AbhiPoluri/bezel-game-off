@@ -1,0 +1,319 @@
+{
+ "fast": [
+  [
+   0.0,
+   0.0,
+   105.0,
+   {}
+  ],
+  [
+   0.0,
+   0.0,
+   95.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   14.5,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   10.5,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   0.5,
+   {
+    "gear": 2,
+    "jump": true,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -6.0,
+   -12.95,
+   {
+    "gear": 1,
+    "air": true,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -6.0,
+   -19.5,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -6.0,
+   -23.0,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -6.0,
+   -33.0,
+   {
+    "gear": 1
+   }
+  ]
+ ],
+ "safe": [
+  [
+   0.0,
+   0.0,
+   105.0,
+   {}
+  ],
+  [
+   0.0,
+   0.0,
+   95.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   70.0,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   62.0,
+   {}
+  ],
+  [
+   1.0,
+   0.0,
+   40.0,
+   {}
+  ],
+  [
+   6.0,
+   0.0,
+   30.0,
+   {}
+  ],
+  [
+   11.0,
+   0.0,
+   20.0,
+   {}
+  ],
+  [
+   15.5,
+   -9.4,
+   12.0,
+   {}
+  ],
+  [
+   15.5,
+   -9.4,
+   -15.8,
+   {}
+  ],
+  [
+   15.5,
+   -6.0,
+   -18.5,
+   {
+    "climb": true
+   }
+  ],
+  [
+   15.5,
+   -6.0,
+   -22.0,
+   {}
+  ],
+  [
+   15.5,
+   -6.0,
+   -33.0,
+   {}
+  ]
+ ],
+ "_meta": {
+  "auto_up": false,
+  "source": "tools/gen_piston_fixture.py",
+  "variant": "rail",
+  "piece": {
+   "k": 0,
+   "kind": "piston",
+   "variant": "rail",
+   "moment": "mid-jump",
+   "motion": "rise",
+   "space": "facade",
+   "A": 0,
+   "B": 1,
+   "active": 1,
+   "arrival": 2,
+   "t0": 4.0,
+   "t1": 8.03,
+   "t_save": 1.5,
+   "lineup": [
+    -10.5,
+    21.7,
+    0.0
+   ],
+   "ghost": [
+    14.28,
+    14.1,
+    0.0
+   ],
+   "morphs": [
+    {
+     "id": "piston_0_1",
+     "size": [
+      6.646,
+      0.8,
+      4.0
+     ],
+     "surface": "plates",
+     "poses": {
+      "0": {
+       "pos": [
+        14.277,
+        6.6,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "1": {
+       "pos": [
+        14.277,
+        13.6,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "2": {
+       "pos": [
+        14.277,
+        6.6,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "id": "piston_knee_0_1",
+     "size": [
+      3.0,
+      1.4,
+      4.0
+     ],
+     "surface": "plates",
+     "poses": {
+      "0": {
+       "pos": [
+        15.5,
+        5.5,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "1": {
+       "pos": [
+        15.5,
+        12.5,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "2": {
+       "pos": [
+        15.5,
+        5.5,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    }
+   ],
+   "housings": [
+    [
+     15.8,
+     -22.0,
+     -2.55,
+     17.0,
+     14.0,
+     -2.05
+    ],
+    [
+     15.8,
+     -22.0,
+     2.05,
+     17.0,
+     14.0,
+     2.55
+    ],
+    [
+     14.0,
+     4.2,
+     -2.0,
+     17.0,
+     4.8,
+     2.0
+    ]
+   ],
+   "intent": {
+    "entry": "A high roof over a 17 m street; the lower roof across sits 6.0 m down, a lift car hangs low on the far face between two rails, its Drift ghost up at the lip.",
+    "decision": "You arrive in Rush: take off, then turn down to Drift in the air (the clamp shortens your arc onto the risen pad). Hold Rush and you fall.",
+    "hero": "The pad punches up under you mid-fall; you land level with the floor and run in."
+   }
+  },
+  "air_from": 5
+ }
+}

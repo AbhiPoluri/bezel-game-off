@@ -1,0 +1,658 @@
+{
+ "version": 1,
+ "name": "Generator",
+ "kind": "prop",
+ "seed": 583,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 192,
+  "budget": 5000,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "pad",
+   "shape": "box",
+   "size": [
+    2.4,
+    0.2,
+    1.8
+   ],
+   "position": [
+    0,
+    0.1,
+    0
+   ],
+   "color": "#77746e",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const n = s.fbm(u * 2, v * 2, 7, 4); const streak = s.fbm(u * 6, v * 0.4, 2, 3); const pit = s.speckle(u, v, z * size[2], 40, 0.25); let c = s.shade(base, 0.85 + n * 0.15 - s.step(0.5, 0.8, streak) * 0.18); return { color: c, bump: -pit * 0.002 + n * 0.003, roughness: 0.95 }"
+  },
+  {
+   "name": "core",
+   "shape": "box",
+   "size": [
+    1.6,
+    1.5,
+    1.1
+   ],
+   "position": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#4b5e4f",
+   "bevel": 0.03,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.5, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.9); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_0",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.7,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_1",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.6,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_2",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.49999999999999994,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_3",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.3999999999999999,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_4",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.29999999999999993,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_5",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.19999999999999996,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_6",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.09999999999999987,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_7",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    1.1102230246251565e-16,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_8",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.10000000000000009,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_9",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.20000000000000007,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_10",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.30000000000000004,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_11",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.40000000000000013,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_12",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.5000000000000002,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_13",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.6000000000000001,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "fin_14",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.7000000000000002,
+    0.9,
+    0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_0",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.7,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_1",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.6,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_2",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.49999999999999994,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_3",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.3999999999999999,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_4",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.29999999999999993,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_5",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.19999999999999996,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_6",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    -0.09999999999999987,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_7",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    1.1102230246251565e-16,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_8",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.10000000000000009,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_9",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.20000000000000007,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_10",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.30000000000000004,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_11",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.40000000000000013,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_12",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.5000000000000002,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_13",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.6000000000000001,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "finb_14",
+   "shape": "box",
+   "size": [
+    0.04,
+    1.2,
+    0.3
+   ],
+   "position": [
+    0.7000000000000002,
+    0.9,
+    -0.7
+   ],
+   "color": "#3f4f43",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 1.0); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "bushing_0",
+   "shape": "cylinder",
+   "size": [
+    0.14,
+    0.45,
+    0.14
+   ],
+   "position": [
+    -0.45,
+    1.92,
+    0
+   ],
+   "color": "#c9c2b0",
+   "detail": 10,
+   "paint": "const st = s.stripes(y * size[1], 0.06, 0.5); return { color: s.shade(base, 0.7 + st * 0.35), bump: st * 0.006, roughness: 0.3 }"
+  },
+  {
+   "name": "bushing_1",
+   "shape": "cylinder",
+   "size": [
+    0.14,
+    0.45,
+    0.14
+   ],
+   "position": [
+    0.0,
+    1.92,
+    0
+   ],
+   "color": "#c9c2b0",
+   "detail": 10,
+   "paint": "const st = s.stripes(y * size[1], 0.06, 0.5); return { color: s.shade(base, 0.7 + st * 0.35), bump: st * 0.006, roughness: 0.3 }"
+  },
+  {
+   "name": "bushing_2",
+   "shape": "cylinder",
+   "size": [
+    0.14,
+    0.45,
+    0.14
+   ],
+   "position": [
+    0.45,
+    1.92,
+    0
+   ],
+   "color": "#c9c2b0",
+   "detail": 10,
+   "paint": "const st = s.stripes(y * size[1], 0.06, 0.5); return { color: s.shade(base, 0.7 + st * 0.35), bump: st * 0.006, roughness: 0.3 }"
+  },
+  {
+   "name": "warning",
+   "shape": "box",
+   "size": [
+    0.5,
+    0.35,
+    0.02
+   ],
+   "position": [
+    0.4,
+    1.1,
+    0.56
+   ],
+   "color": "#f2c014",
+   "paint": "const tri = M.abs(x) * 2 < (y + 0.5) * 0.9 && y > -0.35 ? 1 : 0; return { color: tri ? s.rgb('#16171a') : base, roughness: 0.6 }"
+  },
+  {
+   "name": "cable_a",
+   "shape": "limb",
+   "from": [
+    -0.45,
+    2.1,
+    0
+   ],
+   "to": [
+    -1.3,
+    0.2,
+    0.6
+   ],
+   "radius": 0.035,
+   "color": "#16171a",
+   "via": [
+    -1.4,
+    2.0,
+    0.3
+   ]
+  },
+  {
+   "name": "cable_b",
+   "shape": "limb",
+   "from": [
+    0.45,
+    2.1,
+    0
+   ],
+   "to": [
+    1.3,
+    0.2,
+    -0.6
+   ],
+   "radius": 0.035,
+   "color": "#16171a",
+   "via": [
+    1.5,
+    1.8,
+    -0.2
+   ]
+  },
+  {
+   "name": "status",
+   "shape": "box",
+   "size": [
+    0.08,
+    0.08,
+    0.02
+   ],
+   "position": [
+    -0.5,
+    1.4,
+    0.56
+   ],
+   "color": "#ff9a1a",
+   "material": {
+    "emissive": "#ff9a1a",
+    "emissiveStrength": 4,
+    "roughness": 0.3
+   }
+  }
+ ]
+}

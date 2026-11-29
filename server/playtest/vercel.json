@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "redirects": [{ "source": "/r/:id([A-Za-z2-9]{8})", "destination": "/play/?replay=:id", "permanent": false }],
+  "rewrites": [{ "source": "/:p(run|board|ghost|health|claim|save|match|rating|overall|replay|daily|endless)", "destination": "/api/lb?p=:p" }],
+  "crons": [{ "path": "/api/lb?p=health&db=1", "schedule": "17 9 * * *" }],
+  "functions": {
+    "api/lb.js": { "maxDuration": 10, "includeFiles": "lib/{pars,match_pool}.json" },
+    "api/feedback.js": { "maxDuration": 30 }
+  },
+  "headers": [
+    { "source": "/play/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] },
+    { "source": "/client/latest.json", "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }] },
+    { "source": "/client/(.*).pck", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "name": "Service Door",
+ "kind": "prop",
+ "seed": 600,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 200,
+  "budget": 1200,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "frame",
+   "shape": "box",
+   "size": [
+    1.2,
+    2.3,
+    0.08
+   ],
+   "position": [
+    0,
+    1.15,
+    0.04
+   ],
+   "color": "#8d9196",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.6, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.4); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "leaf",
+   "shape": "box",
+   "size": [
+    1.0,
+    2.1,
+    0.06
+   ],
+   "position": [
+    0,
+    1.05,
+    0.1
+   ],
+   "color": "#a7abb0",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 1.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.3); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "grille",
+   "shape": "box",
+   "size": [
+    0.6,
+    0.9,
+    0.02
+   ],
+   "position": [
+    0,
+    1.3,
+    0.135
+   ],
+   "color": "#6b7076",
+   "paint": "const st = s.stripes(y * size[1], 0.05, 0.55); return { color: st > 0.5 ? s.shade(base, 1.15) : s.rgb('#1a1c1f'), bump: st * 0.006, roughness: 0.6 }"
+  },
+  {
+   "name": "plate",
+   "shape": "box",
+   "size": [
+    0.16,
+    0.2,
+    0.02
+   ],
+   "position": [
+    0.3,
+    1.95,
+    0.135
+   ],
+   "color": "#e06a1f",
+   "paint": "return { color: base, roughness: 0.5 }"
+  },
+  {
+   "name": "handle",
+   "shape": "box",
+   "size": [
+    0.04,
+    0.16,
+    0.05
+   ],
+   "position": [
+    0.38,
+    1.05,
+    0.15
+   ],
+   "color": "#363c47"
+  }
+ ]
+}

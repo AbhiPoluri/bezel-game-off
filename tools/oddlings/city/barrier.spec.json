@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "name": "Barrier",
+ "kind": "prop",
+ "seed": 940,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 160,
+  "budget": 1500,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "body",
+   "shape": "extrude",
+   "size": [
+    0.6,
+    0.82,
+    2.0
+   ],
+   "position": [
+    0,
+    0.41,
+    0
+   ],
+   "color": "#77746e",
+   "profile": [
+    [
+     -0.3,
+     0
+    ],
+    [
+     0.3,
+     0
+    ],
+    [
+     0.26,
+     0.1
+    ],
+    [
+     0.1,
+     0.32
+    ],
+    [
+     0.08,
+     1.0
+    ],
+    [
+     -0.08,
+     1.0
+    ],
+    [
+     -0.1,
+     0.32
+    ],
+    [
+     -0.26,
+     0.1
+    ]
+   ],
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const n = s.fbm(u * 2, v * 2, 7, 4); const streak = s.fbm(u * 6, v * 0.4, 2, 3); const pit = s.speckle(u, v, z * size[2], 40, 0.25); let c = s.shade(base, 0.85 + n * 0.15 - s.step(0.5, 0.8, streak) * 0.18); return { color: c, bump: -pit * 0.002 + n * 0.003, roughness: 0.95 }"
+  },
+  {
+   "name": "stripe",
+   "shape": "box",
+   "size": [
+    0.22,
+    0.25,
+    2.0
+   ],
+   "position": [
+    0,
+    0.62,
+    0
+   ],
+   "color": "#f2c014",
+   "paint": "const d = s.stripes(x * size[0] + y * size[1] + z * size[2], 0.3, 0.5); const w = s.worn(x * size[0], y * size[1], z * size[2], 9, 1.0); let c = d > 0.5 ? s.rgb('#f2c014') : s.rgb('#16171a'); c = s.blend(c, s.rgb('#5a5650'), w * 0.6); return { color: c, roughness: 0.7, bump: -w * 0.0015 }"
+  },
+  {
+   "name": "reflector",
+   "shape": "box",
+   "size": [
+    0.05,
+    0.08,
+    0.12
+   ],
+   "position": [
+    0.06,
+    0.78,
+    0.8
+   ],
+   "color": "#ff7a1a",
+   "material": {
+    "emissive": "#ff7a1a",
+    "emissiveStrength": 2.5,
+    "roughness": 0.3
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "version": 1,
+ "name": "Vent Stack",
+ "kind": "prop",
+ "seed": 377,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 192,
+  "budget": 4000,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "plinth",
+   "shape": "box",
+   "size": [
+    1.4,
+    0.3,
+    1.0
+   ],
+   "position": [
+    0,
+    0.15,
+    0
+   ],
+   "color": "#77746e",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const n = s.fbm(u * 2, v * 2, 7, 4); const streak = s.fbm(u * 6, v * 0.4, 2, 3); const pit = s.speckle(u, v, z * size[2], 40, 0.25); let c = s.shade(base, 0.85 + n * 0.15 - s.step(0.5, 0.8, streak) * 0.18); return { color: c, bump: -pit * 0.002 + n * 0.003, roughness: 0.95 }"
+  },
+  {
+   "name": "pipe_a",
+   "shape": "cylinder",
+   "size": [
+    0.44,
+    2.6,
+    0.44
+   ],
+   "position": [
+    -0.35,
+    1.6,
+    0
+   ],
+   "color": "#5d6573",
+   "detail": 16,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "cowl_a",
+   "shape": "cone",
+   "size": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "position": [
+    -0.35,
+    3.05,
+    0
+   ],
+   "color": "#363c47",
+   "taper": 0.25,
+   "detail": 16,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.8); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "pipe_b",
+   "shape": "cylinder",
+   "size": [
+    0.3,
+    1.8,
+    0.3
+   ],
+   "position": [
+    0.3,
+    1.2,
+    0.15
+   ],
+   "color": "#5d6573",
+   "detail": 16,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "band_b",
+   "shape": "cylinder",
+   "size": [
+    0.34,
+    0.08,
+    0.34
+   ],
+   "position": [
+    0.3,
+    1.6,
+    0.15
+   ],
+   "color": "#f2c014",
+   "detail": 16,
+   "paint": "const d = s.stripes(x * size[0] + y * size[1] + z * size[2], 0.1, 0.5); const w = s.worn(x * size[0], y * size[1], z * size[2], 9, 1.0); let c = d > 0.5 ? s.rgb('#f2c014') : s.rgb('#16171a'); c = s.blend(c, s.rgb('#5a5650'), w * 0.6); return { color: c, roughness: 0.7, bump: -w * 0.0015 }"
+  },
+  {
+   "name": "cap_b",
+   "shape": "cylinder",
+   "size": [
+    0.4,
+    0.08,
+    0.4
+   ],
+   "position": [
+    0.3,
+    2.14,
+    0.15
+   ],
+   "color": "#363c47",
+   "detail": 16
+  },
+  {
+   "name": "duct",
+   "shape": "limb",
+   "from": [
+    0.35,
+    0.3,
+    -0.3
+   ],
+   "to": [
+    1.2,
+    0.3,
+    -0.3
+   ],
+   "radius": 0.16,
+   "color": "#363c47",
+   "via": [
+    0.35,
+    1.2,
+    -0.3
+   ],
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const rib = 0.5 + 0.5 * M.sin(u * 2 * M.PI / 0.08); const r = s.step(0.62, 0.85, s.fbm(u * 1.2, v * 2.5, 3, 4) + s.step(0, 0.5, -y) * 0.3); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 5, 0.8)); let c = s.shade(base, 0.78 + rib * 0.25); c = s.blend(c, s.rgb('#7a3a1c'), r * 0.85); c = s.blend(c, s.rgb('#1b1814'), s.step(-0.2, 0.5, -y) * 0.35); return { color: c, bump: rib * 0.012, roughness: 0.5 + r * 0.45, metalness: (1 - r) * 0.35 + w * 0.3 }"
+  },
+  {
+   "name": "pipe_c",
+   "shape": "cylinder",
+   "size": [
+    0.18,
+    1.2,
+    0.18
+   ],
+   "position": [
+    0.45,
+    0.9,
+    -0.05
+   ],
+   "color": "#7a3a1c",
+   "detail": 16,
+   "material": "rust"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+  "api": "same",
+  "dev_same_origin": true,
+  "note": "The leaderboard API's base URL (server/leaderboard: POST /run, GET /board, GET /ghost). \"same\" is the page's own origin in a browser (the hosted playtest), offline elsewhere. Empty is offline (local bests and your own ghost). In a browser on the LAN dev server the game uses that server's /lb instead. --lb-api=<url> or BEZEL_LB_API override it."
+}

@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [{ "source": "/:p(run|board|ghost|health|claim|save|match|rating|overall|replay|daily|endless)", "destination": "/api/lb?p=:p" }],
+  "functions": { "api/lb.js": { "maxDuration": 10, "includeFiles": "lib/{pars,match_pool}.json" } }
+}

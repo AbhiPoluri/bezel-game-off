@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/synth/synth_surface.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/tex/concrete_c.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/tex/concrete_n.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/tex/concrete_r.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/city_8148/neon_field.png" id="5"]
+
+[resource]
+resource_name = "x_concrete"
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/rough_tex = ExtResource("4")
+shader_parameter/neon_field = ExtResource("5")
+shader_parameter/field_rect = Vector4(-40, -40, 560, 560)
+shader_parameter/field_y = Vector2(-20, 120)
+shader_parameter/tile = Vector2(4.0, 4.0)
+shader_parameter/metallic = 0.0
+shader_parameter/rust = 0.12
+shader_parameter/leaks = 0.55
+shader_parameter/chips = 0.1
+shader_parameter/edge_wear = 0.5
+shader_parameter/wet = 0.0
+shader_parameter/rough_scale = 1.0
+shader_parameter/tex_contrast = 1.0

@@ -1,0 +1,159 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Bezel"
+config/description="A first-person platformer where your speed shifts you between dimensions."
+run/main_scene="res://levels/overpass.tscn"
+run/flush_stdout_on_print=true
+config/icon="res://icon.png"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+Dims="*res://scripts/dims/dims.gd"
+Music="*res://scripts/audio/music.gd"
+Settings="*res://scripts/ui/settings.gd"
+Loading="*res://scripts/ui/loading.gd"
+Pad="*res://scripts/ui/pad.gd"
+Boards="*res://scripts/net/boards.gd"
+Versus="*res://scripts/net/versus.gd"
+Coop="*res://scripts/net/coop.gd"
+Client="*res://scripts/net/client.gd"
+Replays="*res://scripts/net/replays.gd"
+Cosmetics="*res://scripts/cosmetics/cosmetics.gd"
+Retro="*res://scripts/ui/retro.gd"
+Quality="*res://scripts/ui/quality.gd"
+
+[debug]
+
+settings/gdscript/always_track_call_stacks=true
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[physics]
+
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=12
+common/physics_interpolation=true
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+limits/opengl/max_lights_per_object=16
+limits/opengl/max_renderable_lights=64
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="gl_compatibility"
+renderer/rendering_method.web="gl_compatibility"
+gl_compatibility/driver.windows="opengl3_angle"
+anti_aliasing/quality/msaa_3d=2
+
+[shader_globals]
+
+dl_ambient={
+"type": "color",
+"value": Color(0.12, 0.15, 0.17, 1)
+}
+dl_fog={
+"type": "color",
+"value": Color(0.19, 0.2, 0.21, 0.009)
+}
+bz_look={
+"type": "vec4",
+"value": Vector4(0, 0, -1, 0)
+}
+bz_lights={
+"type": "sampler2D",
+"value": ""
+}
+bz_lights_n={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_haze={
+"type": "sampler2D",
+"value": ""
+}
+bz_haze_n={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_pools={
+"type": "sampler2D",
+"value": ""
+}
+bz_pools_n={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_fx={
+"type": "vec4",
+"value": Vector4(0, 0, 1, 0)
+}
+bz_glare={
+"type": "sampler2D",
+"value": ""
+}
+bz_glare_n={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_moon_soft={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_env_ambient={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_lamp_flood={
+"type": "vec4",
+"value": Vector4(0, 1, 0, 0)
+}
+bz_paint={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_bounce={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_gear_glow={
+"type": "vec4",
+"value": Vector4(0.494, 0.91, 0.863, 0)
+}
+bz_wet={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_snow={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_cover={
+"type": "sampler2D",
+"value": ""
+}
+bz_cover_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_route_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+bz_route_tex={
+"type": "sampler2D",
+"value": ""
+}

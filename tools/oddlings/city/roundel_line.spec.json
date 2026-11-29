@@ -1,0 +1,89 @@
+{
+ "version": 1,
+ "name": "Roundel Line",
+ "kind": "prop",
+ "seed": 901,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 110,
+  "budget": 400,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "disc",
+   "shape": "cylinder",
+   "size": [
+    0.64,
+    0.03,
+    0.64
+   ],
+   "position": [
+    0,
+    0,
+    0.015
+   ],
+   "color": "#e0b41c",
+   "detail": 24,
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "material": {
+    "emissive": "#e0b41c",
+    "emissiveStrength": 0.8,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "ring",
+   "shape": "cylinder",
+   "size": [
+    0.4,
+    0.01,
+    0.4
+   ],
+   "position": [
+    0,
+    0,
+    0.035
+   ],
+   "color": "#141414",
+   "detail": 24,
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "dot",
+   "shape": "cylinder",
+   "size": [
+    0.24,
+    0.012,
+    0.24
+   ],
+   "position": [
+    0,
+    0,
+    0.04
+   ],
+   "color": "#e0b41c",
+   "detail": 24,
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "material": {
+    "emissive": "#e0b41c",
+    "emissiveStrength": 0.8,
+    "roughness": 0.3
+   }
+  }
+ ]
+}

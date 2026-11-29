@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://shaders/synth/synth_paint.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/tex/chevron_c.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/city_8148/neon_field.png" id="3"]
+
+[resource]
+resource_name = "x_chevron"
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/neon_field = ExtResource("3")
+shader_parameter/field_rect = Vector4(-40, -40, 560, 560)
+shader_parameter/field_y = Vector2(-20, 120)
+shader_parameter/glow = 0.9

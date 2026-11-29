@@ -1,0 +1,247 @@
+{
+ "name": "moves_fixture",
+ "look": "city",
+ "story": "",
+ "spawn": {
+  "pos": [
+   0.0,
+   0.05,
+   0.0
+  ],
+  "yaw": 0.0
+ },
+ "pieces": [
+  {
+   "id": "p1",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -20.0,
+    -44.0
+   ],
+   "size": [
+    5.0,
+    40.0,
+    92.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p2",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -23.0,
+    -109.0
+   ],
+   "size": [
+    5.0,
+    34.0,
+    32.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p3",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -23.0,
+    -145.5
+   ],
+   "size": [
+    5.0,
+    34.0,
+    29.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p4",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -21.25,
+    -175.0
+   ],
+   "size": [
+    5.0,
+    37.5,
+    30.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p5",
+   "kind": "block",
+   "pos": [
+    3.1,
+    -2.5,
+    -197.0
+   ],
+   "size": [
+    0.6,
+    11.0,
+    18.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p6",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -21.25,
+    -209.5
+   ],
+   "size": [
+    5.0,
+    37.5,
+    13.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": 1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p7",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -21.25,
+    -231.0
+   ],
+   "size": [
+    5.0,
+    37.5,
+    30.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p8",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -25.25,
+    -260.5
+   ],
+   "size": [
+    5.0,
+    29.5,
+    23.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": 2,
+   "surface": "concrete"
+  },
+  {
+   "id": "p9",
+   "kind": "block",
+   "pos": [
+    0.0,
+    -25.25,
+    -286.0
+   ],
+   "size": [
+    5.0,
+    29.5,
+    28.0
+   ],
+   "rot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "band": -1,
+   "surface": "concrete"
+  },
+  {
+   "id": "p10",
+   "kind": "trigger",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "trigger": "start",
+   "name": "start",
+   "size": [
+    8.0,
+    4.0,
+    8.0
+   ],
+   "band": -1,
+   "aim": null
+  },
+  {
+   "id": "p11",
+   "kind": "trigger",
+   "pos": [
+    0.0,
+    -10.5,
+    -296.0
+   ],
+   "trigger": "goal",
+   "name": "goal",
+   "size": [
+    6.0,
+    4.0,
+    6.0
+   ],
+   "band": -1,
+   "aim": null
+  }
+ ],
+ "merge_solids": true,
+ "kill_y": -45.0,
+ "atmos": {
+  "ambient": 0.4,
+  "moon": 0.75
+ },
+ "next_id": 12
+}

@@ -1,0 +1,26 @@
+; Bezel's desktop launcher (owner 2026-11-22: "a client for people to download", "release updates
+; and it auto detects and updates"): this small project is what the download is. It fetches the
+; game's pack from the site when there's a newer one and starts the game from it.
+
+config_version=5
+
+[application]
+
+config/name="Bezel Launcher"
+config/description="Keeps Bezel up to date and starts it."
+run/main_scene="res://launcher.tscn"
+config/icon="res://icon.png"
+config/windows_native_icon="res://icon.ico"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/resizable=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

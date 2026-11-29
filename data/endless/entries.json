@@ -1,0 +1,1011 @@
+{
+"counts": {
+"direct": 150,
+"none": 1,
+"pad": 208,
+"runway": 210
+},
+"course": {
+"8707_20": "lost the ace in 330 s course sweeps at stage 4 (seeds 13, 113, 119, 50 m from its lip): after a climb it's under Rush's band, collapses to Drift and falls through the Rush roof after it",
+"9131_37": "lost the ace in a 330 s course sweep (today's Daily 54393559 under the fix, stage 4, 50 m in): it mantles a 0.5 m step, drops under Rush's band, collapses to Drift and falls through the Rush roof after it",
+"9991_7": "lost the ace in a 330 s course sweep (seed 34, stage 2, 38 m in after its Redline slide)"
+},
+"entries": {
+"10001_13": [
+"direct",
+"pad",
+"runway"
+],
+"10062_15": [
+"direct",
+"pad",
+"runway"
+],
+"10069_35": [
+"direct",
+"pad",
+"runway"
+],
+"10078_27": [
+"direct",
+"pad",
+"runway"
+],
+"10084_9": [
+"pad",
+"runway"
+],
+"10085_23": [
+"pad",
+"runway"
+],
+"10092_8": [
+"direct",
+"pad",
+"runway"
+],
+"10093_41": [
+"direct",
+"pad",
+"runway"
+],
+"10097_11": [
+"pad",
+"runway"
+],
+"10109_28": [
+"direct",
+"pad",
+"runway"
+],
+"10113_5": [
+"direct",
+"pad",
+"runway"
+],
+"10123_63": [
+"direct",
+"pad",
+"runway"
+],
+"10131_1": [
+"direct",
+"pad",
+"runway"
+],
+"10134_62": [
+"direct",
+"pad",
+"runway"
+],
+"10147_10": [
+"direct",
+"pad",
+"runway"
+],
+"10177_1": [
+"direct",
+"pad",
+"runway"
+],
+"10191_1": [
+"direct",
+"pad",
+"runway"
+],
+"10193_43": [
+"direct",
+"pad",
+"runway"
+],
+"10198_1": [
+"direct",
+"pad",
+"runway"
+],
+"10199_1": [
+"direct",
+"pad",
+"runway"
+],
+"10220_65": [
+"direct",
+"pad",
+"runway"
+],
+"10221_16": [
+"direct",
+"pad",
+"runway"
+],
+"10228_21": [
+"direct",
+"pad",
+"runway"
+],
+"10240_41": [
+"direct",
+"pad",
+"runway"
+],
+"10242_60": [
+"direct",
+"pad",
+"runway"
+],
+"10244_19": [
+"direct",
+"pad",
+"runway"
+],
+"10252_14": [
+"pad",
+"runway"
+],
+"10261_18": [
+"direct",
+"pad",
+"runway"
+],
+"10266_56": [
+"direct",
+"pad",
+"runway"
+],
+"10272_13": [
+"pad",
+"runway"
+],
+"10279_5": [
+"pad",
+"runway"
+],
+"10282_32": [
+"direct",
+"pad",
+"runway"
+],
+"10292_3": [
+"pad",
+"runway"
+],
+"10296_13": [
+"direct",
+"pad",
+"runway"
+],
+"10314_13": [
+"pad",
+"runway"
+],
+"8138_8": [
+"direct",
+"pad",
+"runway"
+],
+"8148_58": [
+"direct",
+"pad",
+"runway"
+],
+"8154_25": [
+"direct",
+"pad",
+"runway"
+],
+"8209_11": [
+"direct",
+"pad",
+"runway"
+],
+"8213_30": [
+"direct",
+"pad",
+"runway"
+],
+"8214_6": [
+"pad",
+"runway"
+],
+"8216_13": [
+"pad",
+"runway"
+],
+"8226_7": [
+"pad",
+"runway"
+],
+"8233_7": [
+"direct",
+"pad",
+"runway"
+],
+"8260_18": [
+"direct",
+"pad",
+"runway"
+],
+"8265_16": [
+"direct",
+"pad",
+"runway"
+],
+"8275_28": [
+"pad",
+"runway"
+],
+"8277_57": [
+"pad",
+"runway"
+],
+"8290_1": [
+"direct",
+"pad",
+"runway"
+],
+"8302_9": [
+"direct",
+"pad",
+"runway"
+],
+"8309_16": [
+"pad",
+"runway"
+],
+"8354_31": [
+"direct",
+"pad",
+"runway"
+],
+"8355_6": [
+"pad",
+"runway"
+],
+"8356_10": [
+"pad",
+"runway"
+],
+"8357_9": [
+"direct",
+"pad",
+"runway"
+],
+"8362_1": [
+"direct",
+"pad",
+"runway"
+],
+"8402_31": [
+"runway"
+],
+"8426_12": [
+"direct",
+"pad",
+"runway"
+],
+"8431_32": [
+"direct",
+"pad",
+"runway"
+],
+"8432_11": [
+"pad",
+"runway"
+],
+"8461_33": [
+"pad",
+"runway"
+],
+"8466_1": [
+"direct",
+"pad",
+"runway"
+],
+"8475_1": [
+"direct",
+"pad",
+"runway"
+],
+"8488_1": [
+"direct",
+"pad",
+"runway"
+],
+"8496_57": [
+"direct",
+"pad",
+"runway"
+],
+"8521_52": [
+"direct",
+"pad",
+"runway"
+],
+"8545_16": [
+"direct",
+"pad",
+"runway"
+],
+"8549_19": [
+"pad",
+"runway"
+],
+"8551_18": [
+"direct",
+"pad",
+"runway"
+],
+"8604_4": [
+"pad",
+"runway"
+],
+"8624_6": [
+"direct",
+"pad",
+"runway"
+],
+"8630_54": [
+"direct",
+"pad",
+"runway"
+],
+"8632_45": [
+"direct",
+"pad",
+"runway"
+],
+"8638_6": [
+"direct",
+"pad",
+"runway"
+],
+"8642_108": [
+"direct",
+"pad",
+"runway"
+],
+"8650_3": [
+"direct",
+"pad",
+"runway"
+],
+"8653_1": [
+"direct",
+"pad",
+"runway"
+],
+"8686_58": [
+"direct",
+"pad",
+"runway"
+],
+"8695_1": [
+"direct",
+"pad",
+"runway"
+],
+"8697_15": [
+"direct",
+"pad",
+"runway"
+],
+"8707_20": [
+"direct",
+"pad",
+"runway"
+],
+"8799_23": [
+"direct",
+"pad",
+"runway"
+],
+"8812_22": [
+"pad",
+"runway"
+],
+"8815_15": [
+"pad",
+"runway"
+],
+"8826_1": [
+"direct",
+"pad",
+"runway"
+],
+"8838_13": [
+"direct",
+"pad",
+"runway"
+],
+"8859_4": [
+"pad",
+"runway"
+],
+"8879_6": [
+"pad",
+"runway"
+],
+"8887_17": [
+"direct"
+],
+"8899_79": [
+"direct",
+"pad",
+"runway"
+],
+"8901_55": [
+"direct",
+"pad",
+"runway"
+],
+"8915_29": [
+"direct",
+"pad",
+"runway"
+],
+"8925_16": [
+"pad",
+"runway"
+],
+"8927_7": [
+"direct",
+"pad",
+"runway"
+],
+"8936_4": [
+"pad",
+"runway"
+],
+"8942_7": [
+"direct",
+"pad",
+"runway"
+],
+"8945_27": [
+"pad",
+"runway"
+],
+"8967_11": [
+"pad",
+"runway"
+],
+"8971_27": [
+"direct",
+"pad",
+"runway"
+],
+"8974_18": [
+"direct",
+"pad",
+"runway"
+],
+"8976_4": [
+"direct",
+"pad",
+"runway"
+],
+"8977_6": [
+"pad",
+"runway"
+],
+"8989_37": [
+"pad",
+"runway"
+],
+"8992_73": [
+"pad",
+"runway"
+],
+"8999_21": [
+"direct",
+"pad",
+"runway"
+],
+"9002_24": [
+"pad",
+"runway"
+],
+"9003_11": [
+"pad",
+"runway"
+],
+"9010_5": [
+"pad",
+"runway"
+],
+"9014_27": [
+"direct",
+"pad",
+"runway"
+],
+"9019_8": [
+"direct",
+"pad",
+"runway"
+],
+"9022_4": [
+"direct",
+"pad",
+"runway"
+],
+"9026_11": [
+"direct",
+"pad",
+"runway"
+],
+"9042_8": [
+"direct",
+"pad",
+"runway"
+],
+"9059_1": [
+"direct",
+"pad",
+"runway"
+],
+"9065_17": [
+"direct",
+"pad",
+"runway"
+],
+"9070_27": [
+"pad",
+"runway"
+],
+"9084_16": [
+"pad",
+"runway"
+],
+"9098_1": [
+"direct",
+"pad",
+"runway"
+],
+"9110_85": [
+"pad",
+"runway"
+],
+"9124_19": [
+"direct",
+"pad",
+"runway"
+],
+"9129_13": [
+"direct",
+"pad",
+"runway"
+],
+"9131_37": [
+"runway"
+],
+"9138_39": [
+"direct",
+"pad",
+"runway"
+],
+"9141_39": [
+"direct",
+"pad",
+"runway"
+],
+"9142_36": [
+"direct",
+"pad",
+"runway"
+],
+"9163_10": [
+"direct",
+"pad",
+"runway"
+],
+"9170_21": [
+"direct",
+"pad",
+"runway"
+],
+"9181_56": [
+"direct",
+"pad",
+"runway"
+],
+"9188_8": [
+"direct",
+"pad",
+"runway"
+],
+"9190_28": [
+"direct",
+"pad",
+"runway"
+],
+"9192_8": [
+"direct",
+"pad",
+"runway"
+],
+"9232_8": [
+"direct",
+"pad",
+"runway"
+],
+"9235_27": [
+"direct",
+"pad",
+"runway"
+],
+"9241_53": [
+"direct",
+"pad",
+"runway"
+],
+"9248_34": [
+"direct",
+"pad",
+"runway"
+],
+"9268_1": [
+"direct",
+"pad",
+"runway"
+],
+"9286_1": [
+"pad",
+"runway"
+],
+"9288_20": [
+"direct",
+"pad",
+"runway"
+],
+"9289_48": [
+"pad",
+"runway"
+],
+"9291_7": [
+"direct",
+"pad",
+"runway"
+],
+"9297_37": [
+"direct",
+"pad",
+"runway"
+],
+"9298_17": [
+"pad",
+"runway"
+],
+"9316_37": [
+"direct",
+"pad",
+"runway"
+],
+"9317_13": [
+"pad",
+"runway"
+],
+"9326_39": [
+"pad",
+"runway"
+],
+"9336_9": [
+"direct",
+"pad",
+"runway"
+],
+"9343_31": [
+"direct",
+"pad",
+"runway"
+],
+"9350_50": [
+"pad",
+"runway"
+],
+"9351_1": [
+"direct",
+"pad",
+"runway"
+],
+"9366_27": [
+"direct",
+"pad",
+"runway"
+],
+"9374_32": [
+"direct",
+"pad",
+"runway"
+],
+"9382_44": [
+"direct",
+"pad",
+"runway"
+],
+"9388_18": [
+"direct",
+"pad",
+"runway"
+],
+"9391_14": [
+"pad",
+"runway"
+],
+"9394_17": [
+"direct",
+"pad",
+"runway"
+],
+"9403_53": [
+"direct",
+"pad",
+"runway"
+],
+"9407_1": [
+"direct",
+"pad",
+"runway"
+],
+"9421_14": [
+"direct",
+"pad",
+"runway"
+],
+"9439_7": [
+"direct",
+"pad",
+"runway"
+],
+"9450_40": [
+"direct",
+"pad",
+"runway"
+],
+"9452_8": [
+"direct",
+"pad",
+"runway"
+],
+"9460_6": [
+"direct",
+"pad",
+"runway"
+],
+"9466_33": [
+"pad",
+"runway"
+],
+"9483_29": [
+"direct",
+"pad",
+"runway"
+],
+"9498_23": [
+"direct",
+"pad",
+"runway"
+],
+"9506_9": [
+"direct",
+"pad",
+"runway"
+],
+"9516_90": [
+"direct",
+"pad",
+"runway"
+],
+"9524_1": [
+"direct",
+"pad",
+"runway"
+],
+"9534_15": [
+"pad",
+"runway"
+],
+"9535_8": [
+"pad",
+"runway"
+],
+"9537_1": [
+"direct",
+"pad",
+"runway"
+],
+"9545_12": [
+"pad",
+"runway"
+],
+"9548_26": [
+"direct",
+"pad",
+"runway"
+],
+"9567_6": [
+"direct",
+"pad",
+"runway"
+],
+"9587_1": [
+"direct",
+"pad",
+"runway"
+],
+"9608_24": [
+"direct",
+"pad",
+"runway"
+],
+"9614_1": [
+"direct",
+"pad",
+"runway"
+],
+"9624_33": [
+"direct",
+"pad",
+"runway"
+],
+"9631_3": [
+"direct",
+"pad",
+"runway"
+],
+"9661_11": [
+"pad",
+"runway"
+],
+"9680_41": [
+"pad",
+"runway"
+],
+"9708_68": [
+"direct",
+"pad",
+"runway"
+],
+"9711_16": [
+"pad",
+"runway"
+],
+"9722_4": [
+"direct",
+"pad",
+"runway"
+],
+"9730_34": [
+"pad",
+"runway"
+],
+"9734_4": [
+"direct",
+"pad",
+"runway"
+],
+"9746_6": [
+"pad",
+"runway"
+],
+"9756_1": [
+"direct",
+"pad",
+"runway"
+],
+"9776_16": [
+"pad",
+"runway"
+],
+"9785_6": [
+"direct",
+"pad",
+"runway"
+],
+"9786_18": [
+"direct",
+"pad",
+"runway"
+],
+"9818_1": [
+"direct",
+"pad",
+"runway"
+],
+"9820_24": [
+"direct",
+"pad",
+"runway"
+],
+"9824_19": [
+"direct",
+"pad",
+"runway"
+],
+"9845_1": [
+"direct",
+"pad",
+"runway"
+],
+"9846_62": [
+"pad",
+"runway"
+],
+"9854_43": [
+"direct",
+"pad",
+"runway"
+],
+"9878_6": [
+"direct",
+"pad",
+"runway"
+],
+"9883_41": [
+"direct",
+"pad",
+"runway"
+],
+"9894_38": [],
+"9907_24": [
+"direct",
+"pad",
+"runway"
+],
+"9909_11": [
+"pad",
+"runway"
+],
+"9912_22": [
+"direct",
+"pad",
+"runway"
+],
+"9917_37": [
+"direct",
+"pad",
+"runway"
+],
+"9929_1": [
+"direct",
+"pad",
+"runway"
+],
+"9932_6": [
+"direct",
+"pad",
+"runway"
+],
+"9957_23": [
+"pad",
+"runway"
+],
+"9990_38": [
+"direct",
+"pad",
+"runway"
+],
+"9991_7": [
+"pad",
+"runway"
+],
+"9992_16": [
+"pad",
+"runway"
+],
+"9994_15": [
+"direct",
+"pad",
+"runway"
+],
+"9996_9": [
+"direct",
+"pad",
+"runway"
+]
+},
+"lead": [
+"9421_14",
+"9297_37"
+],
+"source": "tests/endless_entry.gd (tools/endless_chunks.py --entries)"
+}

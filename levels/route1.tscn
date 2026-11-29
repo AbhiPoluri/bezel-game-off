@@ -1,0 +1,473 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/dims/dim_layer.gd" id="2_dl"]
+[ext_resource type="Script" path="res://scripts/trigger.gd" id="3_tr"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="4_pl"]
+[ext_resource type="Script" path="res://scripts/signage/recall_notice.gd" id="9_rn"]
+[ext_resource type="Script" path="res://scripts/city/city_backdrop.gd" id="5_cb"]
+[ext_resource type="Script" path="res://scripts/city/city_deco.gd" id="6_cd"]
+[ext_resource type="Script" path="res://scripts/city/city_lines.gd" id="7_cl"]
+[ext_resource type="Script" path="res://scripts/signage/depot.gd" id="8_dp"]
+[ext_resource type="Script" path="res://scripts/props/shutter.gd" id="10_sh"]
+[ext_resource type="Script" path="res://scripts/props/beacon.gd" id="11_bc"]
+[ext_resource type="Script" path="res://scripts/props/search_drone.gd" id="12_sd"]
+
+[node name="Route1" type="Node3D"]
+script = ExtResource("1_level")
+kill_y = -37.8
+look = "city"
+story = "res://data/story/route1.json"
+
+[node name="Common" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = -1
+
+[node name="dispatch_roof" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -20, 3)
+size = Vector3(12, 40, 50)
+
+[node name="d4_back" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 2.75, 27.75)
+size = Vector3(12.5, 5.5, 0.5)
+
+[node name="d4_side" type="CSGBox3D" parent="Common"]
+position = Vector3(-6.25, 2.75, 18)
+size = Vector3(0.5, 5.5, 20)
+
+[node name="d4_side_2" type="CSGBox3D" parent="Common"]
+position = Vector3(6.25, 2.75, 18)
+size = Vector3(0.5, 5.5, 20)
+
+[node name="d4_roof" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 5.75, 18)
+size = Vector3(13, 0.5, 20.5)
+
+[node name="d4_front" type="CSGBox3D" parent="Common"]
+position = Vector3(-4.6, 2.75, 8.25)
+size = Vector3(3.3, 5.5, 0.5)
+
+[node name="d4_front_2" type="CSGBox3D" parent="Common"]
+position = Vector3(4.6, 2.75, 8.25)
+size = Vector3(3.3, 5.5, 0.5)
+
+[node name="d4_lintel" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 5, 8.25)
+size = Vector3(6, 1, 0.5)
+
+[node name="dispatch_roof_b" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -20, -30)
+size = Vector3(12, 40, 8)
+
+[node name="ac_box" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 0.4, -9)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="ac_box_2" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 0.4, -16)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="climb_wall" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 1.5, -34.5)
+size = Vector3(12, 3, 1)
+
+[node name="upper_roof" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -17, -42)
+size = Vector3(12, 40, 16)
+
+[node name="run_wall" type="CSGBox3D" parent="Common"]
+position = Vector3(5.5, 2, -55)
+size = Vector3(1, 8, 26)
+
+[node name="far_roof" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -17, -73)
+size = Vector3(12, 40, 22)
+
+[node name="vault_rail" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 3.4, -77)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="depot_roof" type="CSGBox3D" parent="Common"]
+position = Vector3(-7.5, -18.5, -124.5)
+size = Vector3(27, 40, 71)
+
+[node name="depot_back" type="CSGBox3D" parent="Common"]
+position = Vector3(-14, 4.25, -128.25)
+size = Vector3(10.5, 5.5, 0.5)
+
+[node name="depot_side_a" type="CSGBox3D" parent="Common"]
+position = Vector3(-19.25, 4.25, -120)
+size = Vector3(0.5, 5.5, 17)
+
+[node name="depot_side_b" type="CSGBox3D" parent="Common"]
+position = Vector3(-8.75, 4.25, -120)
+size = Vector3(0.5, 5.5, 17)
+
+[node name="depot_roof_slab" type="CSGBox3D" parent="Common"]
+position = Vector3(-14, 7.25, -120)
+size = Vector3(11, 0.5, 17)
+
+[node name="depot_front_a" type="CSGBox3D" parent="Common"]
+position = Vector3(-17.6, 4.25, -111.75)
+size = Vector3(3.3, 5.5, 0.5)
+
+[node name="depot_front_b" type="CSGBox3D" parent="Common"]
+position = Vector3(-10.4, 4.25, -111.75)
+size = Vector3(3.3, 5.5, 0.5)
+
+[node name="depot_lintel" type="CSGBox3D" parent="Common"]
+position = Vector3(-14, 6.25, -111.75)
+size = Vector3(4, 1.5, 0.5)
+
+[node name="vault_box2" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 1.9, -140)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="slide_ramp" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -2.7088, -177.396)
+rotation = Vector3(-0.2094, 0, 0)
+size = Vector3(12, 1, 35.7819)
+
+[node name="street_deck" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -20.9395, -223.5)
+size = Vector3(12, 30, 33)
+
+[node name="street_box" type="CSGBox3D" parent="Common"]
+position = Vector3(2, -5.5395, -226)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="climb_block" type="CSGBox3D" parent="Common"]
+position = Vector3(1, -4.4395, -251)
+size = Vector3(10, 3, 22)
+
+[node name="chasm_street" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -20.9395, -272.5)
+size = Vector3(12, 30, 21)
+
+[node name="chasm_wall" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -4.4395, -283.5)
+size = Vector3(12, 3, 1)
+
+[node name="hill_deck" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -17.9395, -291.5)
+size = Vector3(12, 30, 17)
+
+[node name="hill" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -11.8252, -327.3538)
+rotation = Vector3(-0.2967, 0, 0)
+size = Vector3(14, 1, 57.513)
+
+[node name="runout" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -34.7547, -380)
+size = Vector3(16, 30, 50)
+
+[node name="door_frame" type="CSGBox3D" parent="Common"]
+position = Vector3(8, -14.7547, -380)
+size = Vector3(0.6, 10, 1)
+
+[node name="door_box" type="CSGBox3D" parent="Common"]
+position = Vector3(6.5, -19.3547, -380)
+size = Vector3(2.4, 0.8, 0.6)
+
+[node name="mouth_l" type="CSGBox3D" parent="Common"]
+position = Vector3(-7.5, -16.2547, -412.5)
+size = Vector3(1, 7, 15)
+
+[node name="mouth_r" type="CSGBox3D" parent="Common"]
+position = Vector3(7.5, -16.2547, -412.5)
+size = Vector3(1, 7, 15)
+
+[node name="mouth_roof" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -12.2547, -412.5)
+size = Vector3(16, 1, 15)
+
+[node name="mouth_floor" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -34.7547, -422.5)
+size = Vector3(16, 30, 35)
+
+[node name="Still" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 0
+
+[node name="still_pad" type="CSGBox3D" parent="Still"]
+position = Vector3(-4, -4.4395, -276)
+size = Vector3(8, 3, 14)
+
+[node name="phase_wall" type="CSGBox3D" parent="Still"]
+position = Vector3(-1.5, -14.7547, -380)
+size = Vector3(13, 10, 1)
+
+[node name="Drift" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 1
+
+[node name="drift_lane" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -6.4395, -201)
+size = Vector3(6, 1, 12)
+
+[node name="catwalk_ramp" type="CSGBox3D" parent="Drift"]
+position = Vector3(-4.5, -4.6695, -217.14)
+rotation = Vector3(0.2838, 0, 0)
+size = Vector3(4, 1, 12.5)
+
+[node name="catwalk" type="CSGBox3D" parent="Drift"]
+position = Vector3(-4.5, -2.6895, -242.4)
+size = Vector3(4, 0.5, 39.2)
+
+[node name="phase_wall_2" type="CSGBox3D" parent="Drift"]
+position = Vector3(-1.5, -14.7547, -380)
+size = Vector3(13, 10, 1)
+
+[node name="Rush" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 2
+
+[node name="drift_lane_2" type="CSGBox3D" parent="Rush"]
+position = Vector3(0, -6.4395, -201)
+size = Vector3(6, 1, 12)
+
+[node name="Redline" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 3
+
+[node name="Deco" type="Node3D" parent="."]
+script = ExtResource("6_cd")
+items = [{"kind": "prop", "pos": Vector3(-4.3, 0, 4.5), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "water_tank", "collide": false}, {"kind": "prop", "pos": Vector3(4.8, 0, 5.5), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "antenna_mast", "collide": false}, {"kind": "prop", "pos": Vector3(-4.6, 0, -9), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 90, 0), "strength": 0.00, "name": "hvac_unit", "collide": true}, {"kind": "prop", "pos": Vector3(4.6, 0, -16), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, -90, 0), "strength": 0.00, "name": "hvac_unit", "collide": true}, {"kind": "prop", "pos": Vector3(4.6, 0, -2), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 30, 0), "strength": 0.00, "name": "sat_dish", "collide": false}, {"kind": "prop", "pos": Vector3(-4.8, 0, -30), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 90, 0), "strength": 0.00, "name": "vent_stack", "collide": false}, {"kind": "hazard", "pos": Vector3(0, 0.03, -21.8), "size": Vector3(12, 0.06, 0.4), "color": Color(1.000, 1.000, 0.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, 6), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, 2), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -2), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -6), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -10), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -14), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -18), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -22), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -26), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.25, -20.4, -30), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, 6), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, 2), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -2), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -6), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -10), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -14), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -18), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -22), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -26), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -20.4, -30), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "prop", "pos": Vector3(-4.4, 3, -44), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 90, 0), "strength": 0.00, "name": "generator", "collide": true}, {"kind": "prop", "pos": Vector3(-5.4, 3, -64), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "utility_pole", "collide": false}, {"kind": "prop", "pos": Vector3(-5.4, 3, -83), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "utility_pole", "collide": false}, {"kind": "hazard", "pos": Vector3(0, 1.53, -89.2), "size": Vector3(12, 0.06, 0.4), "color": Color(1.000, 1.000, 0.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(-14, 5.5, -111.45), "size": Vector3(3.6, 0.1, 0.08), "color": Color(0.750, 0.850, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 1.00, "name": "", "collide": false}, {"kind": "prop", "pos": Vector3(4.6, 1.5, -104), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, -90, 0), "strength": 0.00, "name": "hvac_unit", "collide": true}, {"kind": "prop", "pos": Vector3(4.6, 1.5, -132), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, -90, 0), "strength": 0.00, "name": "hvac_unit", "collide": true}, {"kind": "prop", "pos": Vector3(4.6, 1.5, -146), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, -90, 0), "strength": 0.00, "name": "hvac_unit", "collide": true}, {"kind": "prop", "pos": Vector3(-16, 1.5, -142), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "water_tank", "collide": false}, {"kind": "prop", "pos": Vector3(-16, 7.5, -124), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "antenna_mast", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -89), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -93), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -97), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -101), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -105), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -109), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -113), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -117), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -121), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -125), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -129), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -133), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -137), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -141), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -145), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -149), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -153), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(6.25, -18.9, -157), "size": Vector3(0.5, 40, 0.7), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(0, -35.9395, -201), "size": Vector3(14, 0.2, 10), "color": Color(1.000, 0.720, 0.450, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-3.2, -5.4395, -197), "size": Vector3(0.12, 1, 0.12), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(3.2, -5.4395, -197), "size": Vector3(0.12, 1, 0.12), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-3.2, -5.4395, -205), "size": Vector3(0.12, 1, 0.12), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(3.2, -5.4395, -205), "size": Vector3(0.12, 1, 0.12), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.4, -1.8395, -226), "size": Vector3(0.08, 1, 0.08), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.4, -1.8395, -234), "size": Vector3(0.08, 1, 0.08), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.4, -1.8395, -242), "size": Vector3(0.08, 1, 0.08), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.4, -1.8395, -250), "size": Vector3(0.08, 1, 0.08), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(-6.4, -1.8395, -258), "size": Vector3(0.08, 1, 0.08), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "prop", "pos": Vector3(4, -5.9395, -272), "size": Vector3(1, 0, 0), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 90, 0), "strength": 0.00, "name": "container", "collide": true}, {"kind": "lamp", "pos": Vector3(0, -19.7047, -362), "size": Vector3(1.2, 0.04, 1.2), "color": Color(1.000, 0.300, 0.300, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "hazard", "pos": Vector3(0, -12.9047, -405.3), "size": Vector3(16, 0.3, 0.3), "color": Color(1.000, 1.000, 0.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(0, -12.8547, -409), "size": Vector3(2, 0.08, 0.6), "color": Color(1.000, 0.740, 0.460, 1), "rot": Vector3(0, 0, 0), "strength": 1.40, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(0, -12.8547, -416), "size": Vector3(2, 0.08, 0.6), "color": Color(1.000, 0.740, 0.460, 1), "rot": Vector3(0, 0, 0), "strength": 1.40, "name": "", "collide": false}, {"kind": "core", "pos": Vector3(0, -16.2547, -450), "size": Vector3(4, 0, 0), "color": Color(1.000, 0.900, 0.700, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(30, 40, -640), "size": Vector3(44, 480, 44), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(30, 285, -640), "size": Vector3(30, 10, 30), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "solid", "pos": Vector3(30, 330, -640), "size": Vector3(2, 80, 2), "color": Color(1.000, 1.000, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(14, 120, -617.9), "size": Vector3(0.6, 300, 0.2), "color": Color(0.900, 0.950, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(22, 120, -617.9), "size": Vector3(0.6, 300, 0.2), "color": Color(0.900, 0.950, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(30, 120, -617.9), "size": Vector3(0.6, 300, 0.2), "color": Color(0.900, 0.950, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(38, 120, -617.9), "size": Vector3(0.6, 300, 0.2), "color": Color(0.900, 0.950, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(46, 120, -617.9), "size": Vector3(0.6, 300, 0.2), "color": Color(0.900, 0.950, 1.000, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "lamp", "pos": Vector3(30, 371, -640), "size": Vector3(3, 3, 3), "color": Color(1.000, 0.100, 0.120, 1), "rot": Vector3(0, 0, 0), "strength": 0.00, "name": "", "collide": false}, {"kind": "shaft", "pos": Vector3(30, 368, -640), "size": Vector3(1, 120, 30), "color": Color(1.000, 0.300, 0.300, 1), "rot": Vector3(180, 0, 0), "strength": 0.12, "name": "", "collide": false}]
+
+[node name="City" type="Node3D" parent="."]
+script = ExtResource("5_cb")
+center = Vector3(0, 0, -250)
+clear_half_width = 24.0
+clear_z = Vector2(-470, 30)
+
+[node name="Lines" type="Node3D" parent="."]
+script = ExtResource("7_cl")
+cables = [{"a": Vector3(-6.6, 12.52, -64), "b": Vector3(-6.6, 12.52, -83), "sag": 1.140, "r": 0.025, "n": 1, "spread": Vector3(0, 0.35, 0)}, {"a": Vector3(-5.85, 12.52, -64), "b": Vector3(-5.85, 12.52, -83), "sag": 1.140, "r": 0.025, "n": 1, "spread": Vector3(0, 0.35, 0)}, {"a": Vector3(-4.95, 12.52, -64), "b": Vector3(-4.95, 12.52, -83), "sag": 1.140, "r": 0.025, "n": 1, "spread": Vector3(0, 0.35, 0)}, {"a": Vector3(-4.2, 12.52, -64), "b": Vector3(-4.2, 12.52, -83), "sag": 1.140, "r": 0.025, "n": 1, "spread": Vector3(0, 0.35, 0)}]
+pipes = [{"pts": [Vector3(-5.6, 4.2, -35.5), Vector3(-5.6, 4.2, -49.5)], "r": 0.180, "color": Color(0.320, 0.340, 0.400, 1), "brackets": 2.00}]
+
+[node name="Depot9" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.5, -120)
+script = ExtResource("8_dp")
+number = 9
+inside = Vector3(10, 5, 16)
+
+[node name="Depot4" type="Node3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 18)
+script = ExtResource("8_dp")
+number = 4
+inside = Vector3(12, 5.5, 19)
+barred = false
+aisle = 3.4
+light = 0.35
+rows = 4
+
+[node name="Shutter" type="Node3D" parent="."]
+position = Vector3(0, 0, 8.25)
+script = ExtResource("10_sh")
+width = 6.0
+height = 4.5
+
+[node name="Beacon0" type="Node3D" parent="."]
+position = Vector3(-5.7, 3.6, 10)
+script = ExtResource("11_bc")
+siren = false
+
+[node name="Beacon1" type="Node3D" parent="."]
+position = Vector3(5.7, 3.6, 10)
+script = ExtResource("11_bc")
+siren = false
+
+[node name="Beacon2" type="Node3D" parent="."]
+position = Vector3(0, 5.55, 7.9)
+script = ExtResource("11_bc")
+siren = true
+
+[node name="Beacon3" type="Node3D" parent="."]
+position = Vector3(-14, 7.55, -116)
+script = ExtResource("11_bc")
+siren = false
+
+[node name="Drone0" type="Node3D" parent="."]
+position = Vector3(0, 30, 60)
+script = ExtResource("12_sd")
+behind = 46.0
+above = 32.0
+side = 10.0
+phase = 0.0
+
+[node name="Drone1" type="Node3D" parent="."]
+position = Vector3(0, 30, 60)
+script = ExtResource("12_sd")
+behind = 60.0
+above = 38.0
+side = -14.0
+phase = 2.1
+
+[node name="Triggers" type="Node3D" parent="."]
+
+[node name="start_line" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, 7.4)
+script = ExtResource("3_tr")
+kind = "start"
+size = Vector3(6, 5, 1)
+dim = -1
+
+[node name="hint_start" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, 3)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 3)
+dim = -1
+
+[node name="tip_vault" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, -6)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 1.2)
+dim = -1
+aim = Vector3(0, 0.8, -9)
+
+[node name="tip_jump" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, -20.6)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 1)
+dim = -1
+aim = Vector3(0, -0.5, -24)
+
+[node name="tip_climb" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, -31.8)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 1)
+dim = -1
+aim = Vector3(0, 2.6, -34)
+
+[node name="tip_wallrun" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -44.6)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 1)
+dim = -1
+aim = Vector3(5, 4.5, -53)
+
+[node name="tip_bands" type="Node3D" parent="Triggers"]
+position = Vector3(0, 1.5, -151)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 1)
+dim = -1
+aim = Vector3(0, -5.4, -201)
+
+[node name="tip_slide" type="Node3D" parent="Triggers"]
+position = Vector3(0, 1.5, -159)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 1)
+dim = -1
+aim = Vector3(0, -1.5, -176)
+
+[node name="tip_shift_down" type="Node3D" parent="Triggers"]
+position = Vector3(-4.5, -2.44, -262.6)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(8, 6, 1.2)
+dim = -1
+aim = Vector3(-4, -2.9, -275)
+
+[node name="hint_climb" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, -27)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 3)
+dim = -1
+
+[node name="cp_upper" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -42)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(10, 3, 3)
+dim = -1
+
+[node name="hint_wallrun" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -45)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 3)
+dim = -1
+
+[node name="cp_wallrun" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -70)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(10, 3, 3)
+dim = -1
+
+[node name="cp_far" type="Node3D" parent="Triggers"]
+position = Vector3(0, 1.5, -100)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(10, 3, 3)
+dim = -1
+
+[node name="hint_drift" type="Node3D" parent="Triggers"]
+position = Vector3(0, 1.5, -157)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 3)
+dim = -1
+
+[node name="cp_island" type="Node3D" parent="Triggers"]
+position = Vector3(0, -5.9395, -211)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(10, 3, 3)
+dim = -1
+
+[node name="two_lines" type="Node3D" parent="Triggers"]
+position = Vector3(0, -5.9395, -216)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 3)
+dim = -1
+
+[node name="handoff" type="Node3D" parent="Triggers"]
+position = Vector3(-2, -2.4395, -256)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 6, 3)
+dim = -1
+
+[node name="cp_walls" type="Node3D" parent="Triggers"]
+position = Vector3(0, -2.9395, -292)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(10, 3, 3)
+dim = -1
+
+[node name="hint_rush" type="Node3D" parent="Triggers"]
+position = Vector3(0, -2.9395, -297)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(12, 4, 3)
+dim = -1
+
+[node name="secret_redline" type="Node3D" parent="Triggers"]
+position = Vector3(0, -19.7547, -362)
+script = ExtResource("3_tr")
+kind = "secret"
+size = Vector3(3, 3, 3)
+dim = 3
+
+[node name="goal" type="Node3D" parent="Triggers"]
+position = Vector3(0, -19.7547, -418)
+script = ExtResource("3_tr")
+kind = "goal"
+size = Vector3(14, 6, 2)
+dim = -1
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, 0.05, 23)
+
+[node name="Player" parent="." instance=ExtResource("4_pl")]
+position = Vector3(0, 0.05, 23)

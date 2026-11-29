@@ -1,0 +1,18 @@
+{
+  "_note": "Single source of truth for movement + dimension tuning. Read by scripts/tuning.gd, tools/blender/make_watch.py and tests/motion_spec.json checks. Speeds in m/s, horizontal.",
+  "bands": [
+    {"name": "Still",   "min": 0.0,  "max": 10.0, "color": "#7ee8dc"},
+    {"name": "Drift",   "min": 9.5,  "max": 14.0, "color": "#ffd21f"},
+    {"name": "Rush",    "min": 13.5, "max": 18.0, "color": "#8f55ff"},
+    {"name": "Redline", "min": 17.5, "max": 26.0, "color": "#e01a2b"}
+  ],
+  "dial_max_speed": 26.0,
+  "dial_sweep_deg": 270.0,
+  "bleed_range": 2.0,
+  "force_time": 0.35,
+  "collapse_time": 0.8,
+  "hard_speed_cap": 30.0,
+  "free_down": true,
+  "down_clamp": true,
+  "forced_up": false
+}

@@ -1,0 +1,106 @@
+{
+ "version": 1,
+ "name": "Roundel Exit",
+ "kind": "prop",
+ "seed": 338,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 100,
+  "budget": 300,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "plate",
+   "shape": "box",
+   "size": [
+    0.5,
+    0.5,
+    0.03
+   ],
+   "position": [
+    0,
+    0,
+    0.015
+   ],
+   "color": "#1e8a4a",
+   "material": {
+    "emissive": "#1e8a4a",
+    "emissiveStrength": 0.8,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "shaft",
+   "shape": "box",
+   "size": [
+    0.24,
+    0.07,
+    0.01
+   ],
+   "position": [
+    -0.03,
+    0,
+    0.035
+   ],
+   "color": "#f2f2ee",
+   "material": {
+    "emissive": "#f2f2ee",
+    "emissiveStrength": 1.2,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "head_a",
+   "shape": "box",
+   "size": [
+    0.13,
+    0.06,
+    0.01
+   ],
+   "position": [
+    0.08,
+    0.04,
+    0.035
+   ],
+   "color": "#f2f2ee",
+   "material": {
+    "emissive": "#f2f2ee",
+    "emissiveStrength": 1.2,
+    "roughness": 0.3
+   },
+   "rotation": [
+    0,
+    0,
+    -40
+   ]
+  },
+  {
+   "name": "head_b",
+   "shape": "box",
+   "size": [
+    0.13,
+    0.06,
+    0.01
+   ],
+   "position": [
+    0.08,
+    -0.04,
+    0.035
+   ],
+   "color": "#f2f2ee",
+   "material": {
+    "emissive": "#f2f2ee",
+    "emissiveStrength": 1.2,
+    "roughness": 0.3
+   },
+   "rotation": [
+    0,
+    0,
+    40
+   ]
+  }
+ ]
+}

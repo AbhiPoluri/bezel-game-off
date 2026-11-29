@@ -1,0 +1,55 @@
+[gd_resource type="ShaderMaterial" load_steps=11 format=3]
+
+[ext_resource type="Shader" path="res://shaders/noir/noir_surface.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/grime.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/leak.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/interiors.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/Asphalt025C_col.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/Asphalt025C_nrm.jpg" id="6"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/Concrete044C_col.jpg" id="7"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/Concrete044C_nrm.jpg" id="8"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/Asphalt025C_orm.jpg" id="9"]
+[ext_resource type="Texture2D" path="res://assets/art/noir/tex/Concrete044C_orm.jpg" id="10"]
+
+[resource]
+resource_name = "noir_roof"
+shader = ExtResource("1")
+shader_parameter/grime_tex = ExtResource("2")
+shader_parameter/leak_tex = ExtResource("3")
+shader_parameter/interiors = ExtResource("4")
+shader_parameter/lit_warm = Color(1.0, 0.56, 0.22, 1.0)
+shader_parameter/lit_cool = Color(0.62, 0.86, 1.0, 1.0)
+shader_parameter/lit_energy = 2.6
+shader_parameter/lit_share = 0.38
+shader_parameter/cool_share = 0.1
+shader_parameter/trim_col = Color(0.62, 0.58, 0.5, 1.0)
+shader_parameter/spandrel_col = Color(0.17, 0.11, 0.07, 1.0)
+shader_parameter/bounce_col = Color(1.0, 0.52, 0.22, 1.0)
+shader_parameter/bounce = 1.0
+shader_parameter/bounce_height = 75.0
+shader_parameter/halo = 0.4
+shader_parameter/soot = 0.0
+shader_parameter/dirt = 0.0
+shader_parameter/wear = 0.0
+shader_parameter/patches = 0.04
+shader_parameter/canyon_col = Color(1.0, 0.55, 0.24, 1.0)
+shader_parameter/canyon_glow = 0.45
+shader_parameter/canyon_height = 22.0
+shader_parameter/canyon_density = 0.014
+shader_parameter/haze_gain = 1.15
+shader_parameter/mode = 1
+shader_parameter/a_tile = Vector2(3.0, 3.0)
+shader_parameter/b_tile = Vector2(2.5, 2.5)
+shader_parameter/b_amount = 0.45
+shader_parameter/grime = 0.35
+shader_parameter/leak = 0.0
+shader_parameter/wet = 0.75
+shader_parameter/normal_strength = 1.0
+shader_parameter/base_tint = Color(1.25, 1.18, 1.1, 1.0)
+shader_parameter/tint_mix = 0.35
+shader_parameter/a_col = ExtResource("5")
+shader_parameter/a_nrm = ExtResource("6")
+shader_parameter/b_col = ExtResource("7")
+shader_parameter/b_nrm = ExtResource("8")
+shader_parameter/a_orm = ExtResource("9")
+shader_parameter/b_orm = ExtResource("10")

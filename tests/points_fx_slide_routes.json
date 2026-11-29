@@ -1,0 +1,291 @@
+{
+ "_meta": {
+  "auto_up": true,
+  "source": "gen_points_fixture.py",
+  "pieces": [
+   {
+    "k": 0,
+    "kind": "points",
+    "variant": "slide",
+    "moment": "run-up",
+    "motion": "slide",
+    "space": "through",
+    "A": 2,
+    "B": 2,
+    "active": 2,
+    "arrival": 1,
+    "t0": 2.6,
+    "t1": 5.89,
+    "t_save": 2.97,
+    "lineup": [
+     28.1,
+     21.7,
+     0.0
+    ],
+    "ghost": [
+     16.0,
+     22.1,
+     2.5
+    ],
+    "morphs": [
+     {
+      "id": "points_2_6_exit",
+      "size": [
+       0.6,
+       5.7,
+       6.0
+      ],
+      "surface": "steel",
+      "poses": {
+       "0": {
+        "pos": [
+         38.4,
+         22.25,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "1": {
+        "pos": [
+         38.4,
+         22.25,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "2": {
+        "pos": [
+         38.4,
+         22.25,
+         -5.6
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     {
+      "id": "points_2_6_door",
+      "size": [
+       7.9,
+       4.3,
+       0.6
+      ],
+      "surface": "steel",
+      "poses": {
+       "0": {
+        "pos": [
+         24.85,
+         21.55,
+         3.1
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "1": {
+        "pos": [
+         24.85,
+         21.55,
+         3.1
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "2": {
+        "pos": [
+         16.0,
+         21.55,
+         3.1
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     }
+    ],
+    "housings": [],
+    "intent": {
+     "entry": "You come into an open storey in Drift; concrete panels in floor tracks: one shuts the far exit, a Rush ghost shuts the side door 6 m in.",
+     "decision": "Build speed down the storey and turn up to Rush 10 m before the far panel, or take the side door in Drift.",
+     "hero": "The panels cross as you sprint at them: the far exit opens and you go straight out of the building into a 10 m jump to the roof below."
+    }
+   }
+  ]
+ },
+ "fast": [
+  [
+   -30.0,
+   21.5,
+   0.0,
+   {}
+  ],
+  [
+   -0.5,
+   21.5,
+   0.0,
+   {}
+  ],
+  [
+   8.0,
+   20.0,
+   0.0,
+   {}
+  ],
+  [
+   28.1,
+   20.0,
+   0.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   36.1,
+   20.0,
+   0.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   38.5,
+   20.0,
+   0.0,
+   {
+    "gear": 2,
+    "jump": true,
+    "piece": "0"
+   }
+  ],
+  [
+   50.5,
+   17.0,
+   0.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   52.5,
+   17.0,
+   0.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   71.0,
+   17.0,
+   0.0,
+   {}
+  ]
+ ],
+ "safe": [
+  [
+   -30.0,
+   21.5,
+   0.0,
+   {}
+  ],
+  [
+   -0.5,
+   21.5,
+   0.0,
+   {}
+  ],
+  [
+   8.0,
+   20.0,
+   0.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   10.0,
+   20.0,
+   0.5,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   19.2,
+   20.0,
+   6.75,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   26.5,
+   20.0,
+   6.75,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   42.4,
+   10.4,
+   6.75,
+   {
+    "climb": true
+   }
+  ],
+  [
+   44.5,
+   13.7,
+   6.75,
+   {
+    "climb": true
+   }
+  ],
+  [
+   48.4,
+   13.7,
+   6.75,
+   {
+    "climb": true
+   }
+  ],
+  [
+   51.0,
+   17.0,
+   6.75,
+   {
+    "climb": true
+   }
+  ],
+  [
+   71.0,
+   17.0,
+   0.0,
+   {}
+  ]
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "name": "Railing",
+ "kind": "prop",
+ "seed": 702,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.02,
+  "detail": 200,
+  "budget": 1500,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "post_0",
+   "shape": "cylinder",
+   "size": [
+    0.07,
+    1.05,
+    0.07
+   ],
+   "position": [
+    -1.95,
+    0.525,
+    0
+   ],
+   "color": "#f2c014",
+   "detail": 10,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "post_1",
+   "shape": "cylinder",
+   "size": [
+    0.07,
+    1.05,
+    0.07
+   ],
+   "position": [
+    -0.65,
+    0.525,
+    0
+   ],
+   "color": "#f2c014",
+   "detail": 10,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "post_2",
+   "shape": "cylinder",
+   "size": [
+    0.07,
+    1.05,
+    0.07
+   ],
+   "position": [
+    0.65,
+    0.525,
+    0
+   ],
+   "color": "#f2c014",
+   "detail": 10,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "post_3",
+   "shape": "cylinder",
+   "size": [
+    0.07,
+    1.05,
+    0.07
+   ],
+   "position": [
+    1.95,
+    0.525,
+    0
+   ],
+   "color": "#f2c014",
+   "detail": 10,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "top_rail",
+   "shape": "cylinder",
+   "size": [
+    0.08,
+    4.0,
+    0.08
+   ],
+   "position": [
+    0,
+    1.06,
+    0
+   ],
+   "color": "#f2c014",
+   "detail": 10,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }",
+   "rotation": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "name": "mid_rail",
+   "shape": "cylinder",
+   "size": [
+    0.06,
+    4.0,
+    0.06
+   ],
+   "position": [
+    0,
+    0.55,
+    0
+   ],
+   "color": "#f2c014",
+   "detail": 10,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }",
+   "rotation": [
+    0,
+    0,
+    90
+   ]
+  },
+  {
+   "name": "foot_0",
+   "shape": "box",
+   "size": [
+    0.14,
+    0.04,
+    0.14
+   ],
+   "position": [
+    -1.95,
+    0.02,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "foot_1",
+   "shape": "box",
+   "size": [
+    0.14,
+    0.04,
+    0.14
+   ],
+   "position": [
+    -0.65,
+    0.02,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "foot_2",
+   "shape": "box",
+   "size": [
+    0.14,
+    0.04,
+    0.14
+   ],
+   "position": [
+    0.65,
+    0.02,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "foot_3",
+   "shape": "box",
+   "size": [
+    0.14,
+    0.04,
+    0.14
+   ],
+   "position": [
+    1.95,
+    0.02,
+    0
+   ],
+   "color": "#363c47"
+  }
+ ]
+}

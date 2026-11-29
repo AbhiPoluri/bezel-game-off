@@ -1,0 +1,171 @@
+{
+ "version": 1,
+ "name": "Floodlight",
+ "kind": "prop",
+ "seed": 634,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 192,
+  "budget": 2500,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "foot",
+   "shape": "box",
+   "size": [
+    0.6,
+    0.12,
+    0.6
+   ],
+   "position": [
+    0,
+    0.06,
+    0
+   ],
+   "color": "#363c47",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.8); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "pole",
+   "shape": "cylinder",
+   "size": [
+    0.12,
+    3.0,
+    0.12
+   ],
+   "position": [
+    0,
+    1.6,
+    0
+   ],
+   "color": "#363c47",
+   "detail": 16,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "bracket",
+   "shape": "box",
+   "size": [
+    0.9,
+    0.08,
+    0.08
+   ],
+   "position": [
+    0,
+    3.1,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "head_0",
+   "shape": "box",
+   "size": [
+    0.4,
+    0.3,
+    0.22
+   ],
+   "position": [
+    0.35,
+    3.1,
+    0.12
+   ],
+   "color": "#363c47",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.4); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }",
+   "rotation": [
+    -25,
+    0,
+    0
+   ],
+   "children": [
+    {
+     "name": "lens_0",
+     "shape": "box",
+     "size": [
+      0.34,
+      0.24,
+      0.02
+     ],
+     "position": [
+      0,
+      0,
+      0.115
+     ],
+     "color": "#ffe2b0",
+     "material": {
+      "emissive": "#ffe2b0",
+      "emissiveStrength": 6,
+      "roughness": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "head_1",
+   "shape": "box",
+   "size": [
+    0.4,
+    0.3,
+    0.22
+   ],
+   "position": [
+    -0.35,
+    3.1,
+    0.12
+   ],
+   "color": "#363c47",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.4); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }",
+   "rotation": [
+    -25,
+    0,
+    0
+   ],
+   "children": [
+    {
+     "name": "lens_1",
+     "shape": "box",
+     "size": [
+      0.34,
+      0.24,
+      0.02
+     ],
+     "position": [
+      0,
+      0,
+      0.115
+     ],
+     "color": "#ffe2b0",
+     "material": {
+      "emissive": "#ffe2b0",
+      "emissiveStrength": 6,
+      "roughness": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "cable",
+   "shape": "limb",
+   "from": [
+    0.05,
+    2.9,
+    -0.05
+   ],
+   "to": [
+    0.25,
+    0.12,
+    -0.25
+   ],
+   "radius": 0.012,
+   "color": "#16171a",
+   "via": [
+    0.3,
+    1.0,
+    -0.4
+   ]
+  }
+ ]
+}

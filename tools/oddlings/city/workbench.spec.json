@@ -1,0 +1,331 @@
+{
+ "version": 1,
+ "name": "Workbench",
+ "kind": "prop",
+ "seed": 529,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 192,
+  "budget": 3500,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "top",
+   "shape": "box",
+   "size": [
+    2.4,
+    0.08,
+    0.9
+   ],
+   "position": [
+    0,
+    0.92,
+    0
+   ],
+   "color": "#6b5a4a",
+   "paint": "const g = s.fbm(x * 9, z * 3, 1, 4); return { color: s.shade(base, 0.75 + g * 0.35), roughness: 0.8 }"
+  },
+  {
+   "name": "leg_0",
+   "shape": "box",
+   "size": [
+    0.07,
+    0.9,
+    0.07
+   ],
+   "position": [
+    1.12,
+    0.45,
+    0.38
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "leg_1",
+   "shape": "box",
+   "size": [
+    0.07,
+    0.9,
+    0.07
+   ],
+   "position": [
+    -1.12,
+    0.45,
+    0.38
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "leg_2",
+   "shape": "box",
+   "size": [
+    0.07,
+    0.9,
+    0.07
+   ],
+   "position": [
+    1.12,
+    0.45,
+    -0.38
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "leg_3",
+   "shape": "box",
+   "size": [
+    0.07,
+    0.9,
+    0.07
+   ],
+   "position": [
+    -1.12,
+    0.45,
+    -0.38
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "shelf",
+   "shape": "box",
+   "size": [
+    2.3,
+    0.04,
+    0.8
+   ],
+   "position": [
+    0,
+    0.25,
+    0
+   ],
+   "color": "#363c47",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.5, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.8); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "crate",
+   "shape": "box",
+   "size": [
+    0.6,
+    0.35,
+    0.5
+   ],
+   "position": [
+    -0.7,
+    0.45,
+    0
+   ],
+   "color": "#3d5f86",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const rib = 0.5 + 0.5 * M.sin(u * 2 * M.PI / 0.08); const r = s.step(0.62, 0.85, s.fbm(u * 1.2, v * 2.5, 3, 4) + s.step(0, 0.5, -y) * 0.3); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 5, 0.8)); let c = s.shade(base, 0.78 + rib * 0.25); c = s.blend(c, s.rgb('#7a3a1c'), r * 0.85); c = s.blend(c, s.rgb('#1b1814'), s.step(-0.2, 0.5, -y) * 0.35); return { color: c, bump: rib * 0.012, roughness: 0.5 + r * 0.45, metalness: (1 - r) * 0.35 + w * 0.3 }"
+  },
+  {
+   "name": "vice",
+   "shape": "box",
+   "size": [
+    0.2,
+    0.18,
+    0.25
+   ],
+   "position": [
+    1.0,
+    1.05,
+    0.3
+   ],
+   "color": "#3e5878",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.4); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "lamp_post",
+   "shape": "limb",
+   "from": [
+    -0.95,
+    0.96,
+    -0.32
+   ],
+   "to": [
+    -0.95,
+    1.55,
+    -0.32
+   ],
+   "radius": 0.025,
+   "color": "#363c47"
+  },
+  {
+   "name": "lamp_arm",
+   "shape": "limb",
+   "from": [
+    -0.95,
+    1.55,
+    -0.32
+   ],
+   "to": [
+    -0.6,
+    1.62,
+    -0.05
+   ],
+   "radius": 0.022,
+   "color": "#363c47"
+  },
+  {
+   "name": "lamp_head",
+   "shape": "cone",
+   "size": [
+    0.26,
+    0.18,
+    0.26
+   ],
+   "position": [
+    -0.6,
+    1.55,
+    -0.05
+   ],
+   "color": "#363c47",
+   "taper": 0.35,
+   "detail": 16
+  },
+  {
+   "name": "lamp_bulb",
+   "shape": "box",
+   "size": [
+    0.12,
+    0.03,
+    0.12
+   ],
+   "position": [
+    -0.6,
+    1.47,
+    -0.05
+   ],
+   "color": "#ffe2b0",
+   "material": {
+    "emissive": "#ffe2b0",
+    "emissiveStrength": 6,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "forearm",
+   "shape": "limb",
+   "from": [
+    -0.2,
+    1.0,
+    0.1
+   ],
+   "to": [
+    0.5,
+    1.0,
+    -0.05
+   ],
+   "radius": 0.06,
+   "color": "#c9c6bd",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.15, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.4); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "wrist_lamp",
+   "shape": "box",
+   "size": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "position": [
+    0.5,
+    1.06,
+    -0.05
+   ],
+   "color": "#4dff7a",
+   "material": {
+    "emissive": "#4dff7a",
+    "emissiveStrength": 4,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "tool_0",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.02,
+    0.28
+   ],
+   "position": [
+    0.1,
+    0.97,
+    0.3
+   ],
+   "color": "#5d6573",
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "tool_1",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.02,
+    0.28
+   ],
+   "position": [
+    0.18,
+    0.97,
+    0.3
+   ],
+   "color": "#5d6573",
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "tool_2",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.02,
+    0.28
+   ],
+   "position": [
+    0.26,
+    0.97,
+    0.3
+   ],
+   "color": "#5d6573",
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "tool_3",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.02,
+    0.28
+   ],
+   "position": [
+    0.33999999999999997,
+    0.97,
+    0.3
+   ],
+   "color": "#5d6573",
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "screen",
+   "shape": "box",
+   "size": [
+    0.5,
+    0.32,
+    0.04
+   ],
+   "position": [
+    0.3,
+    1.12,
+    -0.38
+   ],
+   "color": "#0d1a14",
+   "paint": "const sl = s.stripes(y * size[1], 0.02, 0.5); return { color: s.blend(base, s.rgb('#3cff9a'), sl * 0.35), emissive: sl * 0.5 }",
+   "material": {
+    "emissive": "#3cff9a",
+    "emissiveStrength": 1.5,
+    "roughness": 0.3
+   }
+  }
+ ]
+}

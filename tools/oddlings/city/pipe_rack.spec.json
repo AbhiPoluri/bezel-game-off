@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "name": "Pipe Rack",
+ "kind": "prop",
+ "seed": 557,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 192,
+  "budget": 3500,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "stand_0",
+   "shape": "box",
+   "size": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "position": [
+    0.45,
+    0.5,
+    -2.4
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "standb_0",
+   "shape": "box",
+   "size": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "position": [
+    -0.45,
+    0.5,
+    -2.4
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "cross_0",
+   "shape": "box",
+   "size": [
+    1.1,
+    0.08,
+    0.12
+   ],
+   "position": [
+    0,
+    0.95,
+    -2.4
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "stand_1",
+   "shape": "box",
+   "size": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "position": [
+    0.45,
+    0.5,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "standb_1",
+   "shape": "box",
+   "size": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "position": [
+    -0.45,
+    0.5,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "cross_1",
+   "shape": "box",
+   "size": [
+    1.1,
+    0.08,
+    0.12
+   ],
+   "position": [
+    0,
+    0.95,
+    0
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "stand_2",
+   "shape": "box",
+   "size": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "position": [
+    0.45,
+    0.5,
+    2.4
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "standb_2",
+   "shape": "box",
+   "size": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "position": [
+    -0.45,
+    0.5,
+    2.4
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "cross_2",
+   "shape": "box",
+   "size": [
+    1.1,
+    0.08,
+    0.12
+   ],
+   "position": [
+    0,
+    0.95,
+    2.4
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "pipe_0",
+   "shape": "cylinder",
+   "size": [
+    0.28,
+    6.0,
+    0.28
+   ],
+   "position": [
+    -0.3,
+    1.13,
+    0
+   ],
+   "color": "#5d6573",
+   "detail": 14,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }",
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flange_0",
+   "shape": "cylinder",
+   "size": [
+    0.36000000000000004,
+    0.06,
+    0.36000000000000004
+   ],
+   "position": [
+    -0.3,
+    1.13,
+    1.2
+   ],
+   "color": "#363c47",
+   "detail": 14,
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pipe_1",
+   "shape": "cylinder",
+   "size": [
+    0.2,
+    6.0,
+    0.2
+   ],
+   "position": [
+    0.0,
+    1.09,
+    0
+   ],
+   "color": "#6b5a4a",
+   "detail": 14,
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "material": "rust"
+  },
+  {
+   "name": "flange_1",
+   "shape": "cylinder",
+   "size": [
+    0.28,
+    0.06,
+    0.28
+   ],
+   "position": [
+    0.0,
+    1.09,
+    1.2
+   ],
+   "color": "#363c47",
+   "detail": 14,
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pipe_2",
+   "shape": "cylinder",
+   "size": [
+    0.32,
+    6.0,
+    0.32
+   ],
+   "position": [
+    0.28,
+    1.15,
+    0
+   ],
+   "color": "#3e5878",
+   "detail": 14,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 1.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.5); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }",
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flange_2",
+   "shape": "cylinder",
+   "size": [
+    0.4,
+    0.06,
+    0.4
+   ],
+   "position": [
+    0.28,
+    1.15,
+    1.2
+   ],
+   "color": "#363c47",
+   "detail": 14,
+   "rotation": [
+    90,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "valve_stem",
+   "shape": "cylinder",
+   "size": [
+    0.05,
+    0.3,
+    0.05
+   ],
+   "position": [
+    0.28,
+    1.42,
+    -1.0
+   ],
+   "color": "#363c47",
+   "detail": 8
+  },
+  {
+   "name": "valve_wheel",
+   "shape": "cylinder",
+   "size": [
+    0.32,
+    0.04,
+    0.32
+   ],
+   "position": [
+    0.28,
+    1.57,
+    -1.0
+   ],
+   "color": "#c8321f",
+   "detail": 14
+  }
+ ]
+}

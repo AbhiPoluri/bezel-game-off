@@ -1,0 +1,85 @@
+{
+  "_note": "Route 2 (Sublevel), the metro network (data/maps/route2.json). A few short lines in the run; exposition on the cards. Keys are trigger names in the map.",
+  "pre": [
+    [
+      "WREN",
+      "You're under the city now. Cadence's cameras stop at the street."
+    ],
+    [
+      "DISPATCH",
+      "PC-417: your depot assignment has been updated. Remain stationary on arrival."
+    ],
+    [
+      "WREN",
+      "Ignore it. There's a Cadence relay at the bottom of the line. Get there fast, any way you can."
+    ]
+  ],
+  "cp_halden": [
+    [
+      "WREN",
+      "The trains run on licences, like you. A Still train can't touch you in Drift."
+    ]
+  ],
+  "hint_tube": [
+    [
+      "DISPATCH",
+      "Unit on Line 1. Traffic continues."
+    ]
+  ],
+  "cp_throat": [
+    [
+      "DISPATCH",
+      "Rerouting Line 2 to your licence."
+    ]
+  ],
+  "cp_marrow": [
+    [
+      "WREN",
+      "Marrow. Closed before I was born. Nobody comes down here."
+    ]
+  ],
+  "cp_depot": [
+    [
+      "WREN",
+      "Depot 12. Don't look at them. Keep going."
+    ]
+  ],
+  "alarm_relay": [
+    [
+      "DISPATCH",
+      "Relay breach. Sealing the sublevel."
+    ],
+    [
+      "WREN",
+      "You've got it. Run."
+    ]
+  ],
+  "goal": [
+    [
+      "WREN",
+      "The light ahead. That's me."
+    ]
+  ],
+  "post": [
+    [
+      "WREN",
+      "This is home. Mind the spare arms."
+    ],
+    [
+      "WREN",
+      "The key's good. Now I can sign a message as Cadence."
+    ],
+    [
+      "WREN",
+      "And there's this. A memory core, pulled from a Pacer they caught at the tower last month."
+    ],
+    [
+      "WREN",
+      "It has your number on it, 417."
+    ]
+  ],
+  "end_card": [
+    "ROUTE 2 COMPLETE",
+    "Relay keys stolen: 1"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lantern",
+  "key": "Ab", "mode": "major", "bpm": 173, "seed": 9,
+  "progression": "uplift",
+  "break": {"kicks": "roller", "ghosts": "busy"},
+  "bass": {"style": "bouncy-octave"},
+  "keys": {"instrument": "organ", "style": "hammond_push", "ref": 66, "lo": 57, "vel": 88, "level": 0.75, "wet": 0.3},
+  "rush_extras": [["ride_bell", 9]],
+  "lead": {"instrument": "suitcase", "style": "octaves", "phrase": "flowing", "vel": 88, "vel_long": 96,
+           "dyn": "f", "level": 0.85, "wet": 0.35, "delay": null},
+  "lift": {"peak_ghosts": "busy_peak", "risers_every4": true, "level": 0.55}
+}

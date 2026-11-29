@@ -1,0 +1,255 @@
+{
+ "_meta": {
+  "auto_up": true,
+  "pieces": [
+   {
+    "k": 0,
+    "kind": "flip",
+    "variant": "ramp",
+    "moment": "run-up",
+    "motion": "fold",
+    "space": "facade",
+    "A": 2,
+    "B": 3,
+    "active": 1,
+    "arrival": 2,
+    "t0": 0.15,
+    "t1": 3.56,
+    "t_save": 3.84,
+    "lineup": [
+     0.75,
+     1.7,
+     11.0
+    ],
+    "ghost": [
+     -0.25,
+     0.1,
+     -6.5
+    ],
+    "morphs": [
+     {
+      "id": "flip_2_3",
+      "size": [
+       2.8,
+       0.5,
+       15.0
+      ],
+      "surface": "plates",
+      "pivot": [
+       -1.4,
+       -0.25,
+       0.0
+      ],
+      "poses": {
+       "0": {
+        "pos": [
+         -0.25,
+         0.1,
+         -6.5
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         90.0
+        ]
+       },
+       "1": {
+        "pos": [
+         -0.25,
+         0.1,
+         -6.5
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         90.0
+        ]
+       },
+       "2": {
+        "pos": [
+         1.4,
+         1.759,
+         -6.438
+        ],
+        "rot": [
+         15.466,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     }
+    ],
+    "housings": [],
+    "intent": {
+     "entry": "A facade ledge run in Rush breaks over a 13 m slot; a steel ramp climbs out of it 4.0 m onto a terrace on the far face; its Drift ghost lies folded flat across the slot, flush with both faces.",
+     "decision": "You arrive in Rush: hold it and climb the stair (the terrace's long way round), or turn down to Drift 10 m before the lip and wall-run the plate.",
+     "hero": "The stair folds up into the wall in front of you and you run on the thing you'd have climbed."
+    }
+   }
+  ]
+ },
+ "fast": [
+  [
+   4.0,
+   0.0,
+   124.0,
+   {}
+  ],
+  [
+   2.0,
+   0.0,
+   52.0,
+   {}
+  ],
+  [
+   0.75,
+   0.0,
+   38.0,
+   {}
+  ],
+  [
+   0.75,
+   0.0,
+   11.0,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   0.75,
+   0.0,
+   0.5,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   0.75,
+   0.6,
+   -6.5,
+   {
+    "gear": 1,
+    "wallrun": true,
+    "piece": "0"
+   }
+  ],
+  [
+   0.75,
+   -1.0,
+   -15.0,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   1.25,
+   -1.0,
+   -21.0,
+   {}
+  ],
+  [
+   1.25,
+   -1.0,
+   -49.0,
+   {}
+  ]
+ ],
+ "safe": [
+  [
+   4.0,
+   0.0,
+   124.0,
+   {}
+  ],
+  [
+   2.0,
+   0.0,
+   52.0,
+   {}
+  ],
+  [
+   1.4,
+   0.0,
+   38.0,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.4,
+   0.0,
+   12.0,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.4,
+   0.0,
+   0.5,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.4,
+   2.0,
+   -6.5,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.25,
+   4.0,
+   -15.5,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.25,
+   4.0,
+   -22.4,
+   {
+    "gear": 2,
+    "climb": true
+   }
+  ],
+  [
+   1.25,
+   7.5,
+   -24.0,
+   {
+    "gear": 2,
+    "climb": true
+   }
+  ],
+  [
+   1.25,
+   7.5,
+   -29.5,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.25,
+   -1.0,
+   -37.0,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   1.25,
+   -1.0,
+   -49.0,
+   {}
+  ]
+ ]
+}

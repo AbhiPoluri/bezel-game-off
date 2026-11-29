@@ -1,0 +1,13 @@
+{
+  "name": "dusk",
+  "key": "C", "mode": "minor", "bpm": 171, "seed": 42,
+  "progression": {"A": [["Cm9", 2], ["Abmaj9", 2], ["Fm9", 1], ["Bb13", 1], ["Ebmaj9", 2]],
+                  "A2_end": [["Dm7b5", 1], ["G7#9", 1]],
+                  "B": [["Abmaj9", 2], ["Gm9", 2], ["Fm9", 2], ["G7#9", 2]]},
+  "break": {"kicks": "two_step", "ghosts": "medium"},
+  "bass": {"style": "rolling"},
+  "keys": {"instrument": "suitcase", "style": "comp", "ref": 64, "lo": 55, "vel": 78},
+  "rush_extras": ["ride_bell"],
+  "lead": {"instrument": "alto", "style": "punchy", "phrase": "punchy", "vel": 92, "dyn": "f", "level": 0.8,
+           "wet": 0.3, "delay": null}
+}

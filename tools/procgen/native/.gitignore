@@ -1,0 +1,3 @@
+# built by build.sh (clang++ -O3), never committed
+*.dylib
+*.so

@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/noir/noir_neon.gdshader" id="1"]
+
+[resource]
+resource_name = "noir_emit"
+shader = ExtResource("1")
+shader_parameter/energy = 3.2
+shader_parameter/flicker_share = 0.18
+shader_parameter/chase_speed = 3.0

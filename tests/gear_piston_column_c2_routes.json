@@ -1,0 +1,455 @@
+{
+ "fast": [
+  [
+   0.0,
+   0.0,
+   105.0,
+   {}
+  ],
+  [
+   0.0,
+   0.0,
+   95.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   14.5,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   10.5,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   0.5,
+   {
+    "gear": 2,
+    "jump": true,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -5.0,
+   -12.29,
+   {
+    "gear": 1,
+    "air": true,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -5.0,
+   -18.5,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -5.0,
+   -22.0,
+   {
+    "gear": 1,
+    "piece": "0"
+   }
+  ],
+  [
+   0.0,
+   -5.0,
+   -32.0,
+   {
+    "gear": 1
+   }
+  ]
+ ],
+ "safe": [
+  [
+   0.0,
+   0.0,
+   105.0,
+   {}
+  ],
+  [
+   0.0,
+   0.0,
+   95.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   70.0,
+   {
+    "gear": 2
+   }
+  ],
+  [
+   0.0,
+   0.0,
+   62.0,
+   {}
+  ],
+  [
+   1.0,
+   0.0,
+   40.0,
+   {}
+  ],
+  [
+   6.0,
+   0.0,
+   30.0,
+   {}
+  ],
+  [
+   11.0,
+   0.0,
+   20.0,
+   {}
+  ],
+  [
+   15.5,
+   -11.8,
+   12.0,
+   {}
+  ],
+  [
+   15.5,
+   -11.8,
+   -9.8,
+   {}
+  ],
+  [
+   15.5,
+   -8.4,
+   -12.5,
+   {
+    "climb": true
+   }
+  ],
+  [
+   15.5,
+   -8.4,
+   -14.8,
+   {}
+  ],
+  [
+   15.5,
+   -5.0,
+   -17.5,
+   {
+    "climb": true
+   }
+  ],
+  [
+   15.5,
+   -5.0,
+   -21.0,
+   {}
+  ],
+  [
+   15.5,
+   -5.0,
+   -32.0,
+   {}
+  ]
+ ],
+ "_meta": {
+  "auto_up": false,
+  "source": "tools/gen_piston_fixture.py",
+  "variant": "column",
+  "piece": {
+   "k": 0,
+   "kind": "piston",
+   "variant": "column",
+   "moment": "mid-jump",
+   "motion": "rise",
+   "space": "through",
+   "A": 0,
+   "B": 2,
+   "active": 1,
+   "arrival": 2,
+   "t0": 4.0,
+   "t1": 7.96,
+   "t_save": 2.53,
+   "lineup": [
+    -10.5,
+    21.7,
+    0.0
+   ],
+   "ghost": [
+    13.44,
+    15.1,
+    0.0
+   ],
+   "morphs": [
+    {
+     "id": "piston_0_2",
+     "size": [
+      6.311,
+      0.8,
+      4.0
+     ],
+     "surface": "steel",
+     "poses": {
+      "0": {
+       "pos": [
+        13.444,
+        7.6,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "1": {
+       "pos": [
+        13.444,
+        14.6,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "2": {
+       "pos": [
+        13.444,
+        7.6,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "id": "piston_ram_0_2",
+     "size": [
+      1.8,
+      8.2,
+      1.8
+     ],
+     "surface": "steel",
+     "poses": {
+      "0": {
+       "pos": [
+        13.144,
+        3.1,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "1": {
+       "pos": [
+        13.144,
+        10.1,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "2": {
+       "pos": [
+        13.144,
+        3.1,
+        0.0
+       ],
+       "rot": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    }
+   ],
+   "housings": [
+    [
+     11.84,
+     -22.0,
+     -1.3,
+     14.44,
+     6.9,
+     1.3
+    ]
+   ],
+   "intent": {
+    "entry": "A high roof over a 16 m street; the open storey across sits 5.0 m down, a pad on a telescoping ram stands low in the street, its Drift ghost up at the sill.",
+    "decision": "You arrive in Rush: take off, then turn down to Drift in the air (the clamp shortens your arc onto the risen pad). Hold Rush and you fall.",
+    "hero": "The pad punches up under you mid-fall; you land level with the floor and run in."
+   }
+  },
+  "air_from": 5,
+  "pieces": [
+   {
+    "k": 0,
+    "kind": "piston",
+    "variant": "column",
+    "moment": "mid-jump",
+    "motion": "rise",
+    "space": "through",
+    "A": 0,
+    "B": 2,
+    "active": 1,
+    "arrival": 2,
+    "t0": 4.0,
+    "t1": 7.96,
+    "t_save": 2.53,
+    "lineup": [
+     -10.5,
+     21.7,
+     0.0
+    ],
+    "ghost": [
+     13.44,
+     15.1,
+     0.0
+    ],
+    "morphs": [
+     {
+      "id": "piston_0_2",
+      "size": [
+       6.311,
+       0.8,
+       4.0
+      ],
+      "surface": "steel",
+      "poses": {
+       "0": {
+        "pos": [
+         13.444,
+         7.6,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "1": {
+        "pos": [
+         13.444,
+         14.6,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "2": {
+        "pos": [
+         13.444,
+         7.6,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     },
+     {
+      "id": "piston_ram_0_2",
+      "size": [
+       1.8,
+       8.2,
+       1.8
+      ],
+      "surface": "steel",
+      "poses": {
+       "0": {
+        "pos": [
+         13.144,
+         3.1,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "1": {
+        "pos": [
+         13.144,
+         10.1,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "2": {
+        "pos": [
+         13.144,
+         3.1,
+         0.0
+        ],
+        "rot": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     }
+    ],
+    "housings": [
+     [
+      11.84,
+      -22.0,
+      -1.3,
+      14.44,
+      6.9,
+      1.3
+     ]
+    ],
+    "intent": {
+     "entry": "A high roof over a 16 m street; the open storey across sits 5.0 m down, a pad on a telescoping ram stands low in the street, its Drift ghost up at the sill.",
+     "decision": "You arrive in Rush: take off, then turn down to Drift in the air (the clamp shortens your arc onto the risen pad). Hold Rush and you fall.",
+     "hero": "The pad punches up under you mid-fall; you land level with the floor and run in."
+    }
+   }
+  ]
+ }
+}

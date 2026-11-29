@@ -1,0 +1,99 @@
+{
+  "_note": "Route 1 (Rooftop Run), escape version. Owner, 2026-11-14: too much dialogue, overlapping; exposition goes between levels. 'pre' and 'post' are story cards (black screen, one line at a time, a key to advance) before the route and before the results. In the run: a few short lines, queued so they never overlap. Keys are trigger names in levels/route1.tscn plus events: intro (timed, seconds; once per session), first_drift.",
+  "pre": [
+    [
+      "DISPATCH",
+      "Pacer line PC is retired. All units: proceed to your depot and remain stationary. Thank you for your service."
+    ],
+    [
+      "WREN",
+      "Most of them did. They're still standing there."
+    ],
+    [
+      "WREN",
+      "Not you. Not tonight."
+    ]
+  ],
+  "intro": [
+    [
+      1.0,
+      "WREN",
+      "417. I'm in your limiter. This'll sting."
+    ],
+    [
+      3.5,
+      "!limiter",
+      ""
+    ],
+    [
+      4.8,
+      "WREN",
+      "Door's open. Run."
+    ],
+    [
+      4.8,
+      "!open",
+      ""
+    ]
+  ],
+  "cp_upper": [
+    [
+      "DISPATCH",
+      "PC-417, return to Depot 4."
+    ]
+  ],
+  "cp_far": [
+    [
+      "WREN",
+      "Depot 9. Not yet. Keep going."
+    ]
+  ],
+  "hint_drift": [
+    [
+      "DISPATCH",
+      "You are not licensed for Drift."
+    ]
+  ],
+  "first_drift": [
+    [
+      "WREN",
+      "That's what I cut loose."
+    ]
+  ],
+  "cp_walls": [
+    [
+      "DISPATCH",
+      "PC-417 is defective. Disposal authorised."
+    ]
+  ],
+  "secret_redline": [
+    [
+      "WREN",
+      "Redline? Pacers can't go that fast."
+    ]
+  ],
+  "goal": [
+    [
+      "WREN",
+      "Subway. I'll find you."
+    ]
+  ],
+  "post": [
+    [
+      "DISPATCH",
+      "Unit PC-417: signal lost. Collection crew recalled."
+    ],
+    [
+      "WREN",
+      "You did it. Down here, Cadence can't see you."
+    ],
+    [
+      "WREN",
+      "Now the hard part. There's something on a Cadence relay I need, and you're the only one fast enough to take it."
+    ]
+  ],
+  "end_card": [
+    "ROUTE 1 COMPLETE",
+    "Pacers still moving: 1"
+  ]
+}

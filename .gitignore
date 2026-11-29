@@ -1,0 +1,29 @@
+.godot/
+build/
+qa/out/
+.DS_Store
+docs/refs/vholume/*.import
+data/bzm/
+lb-data/
+
+# generated leftovers (regenerable: procgen strips, base city maps, probes, Python caches)
+__pycache__/
+data/maps/strip_fx_*.json
+data/maps/_probe_*.json
+data/maps/city_8133.json
+data/maps/city_8138.json
+data/maps/city_8139.json
+data/maps/city_8140.json
+data/maps/city_8146.json
+data/maps/city_8148.json
+data/maps/city_8153.json
+data/maps/city_8154.json
+data/maps/city_8155.json
+data/maps/city_8156.json
+data/maps/city_8158.json
+data/client.json
+
+# page art (art/page_paintings): its Python env and caches
+art/**/.venv/
+art/**/__pycache__/
+art/page_paintings/out/

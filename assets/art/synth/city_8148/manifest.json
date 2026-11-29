@@ -1,0 +1,1052 @@
+{
+ "style": "synth",
+ "map": "city_8148_gear",
+ "look": "synthwave",
+ "chunk_size": 96.0,
+ "lod": {
+  "near_end": 230.0,
+  "far_begin": 210.0,
+  "margin": 20.0
+ },
+ "chunks": [
+  {
+   "cell": [
+    -3,
+    -1
+   ],
+   "tris": {
+    "far": 1504,
+    "near": 1504
+   },
+   "far": "res://assets/art/synth/city_8148/c_-3_-1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-3_-1_near.gltf"
+  },
+  {
+   "cell": [
+    -3,
+    1
+   ],
+   "tris": {
+    "far": 230,
+    "near": 230
+   },
+   "far": "res://assets/art/synth/city_8148/c_-3_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-3_1_near.gltf"
+  },
+  {
+   "cell": [
+    -3,
+    3
+   ],
+   "tris": {
+    "far": 3066,
+    "near": 3066
+   },
+   "far": "res://assets/art/synth/city_8148/c_-3_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-3_3_near.gltf"
+  },
+  {
+   "cell": [
+    -3,
+    4
+   ],
+   "tris": {
+    "far": 342,
+    "near": 342
+   },
+   "far": "res://assets/art/synth/city_8148/c_-3_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-3_4_near.gltf"
+  },
+  {
+   "cell": [
+    -3,
+    5
+   ],
+   "tris": {
+    "far": 390,
+    "near": 390
+   },
+   "far": "res://assets/art/synth/city_8148/c_-3_5_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-3_5_near.gltf"
+  },
+  {
+   "cell": [
+    -3,
+    6
+   ],
+   "tris": {
+    "far": 344,
+    "near": 344
+   },
+   "far": "res://assets/art/synth/city_8148/c_-3_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-3_6_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    -2
+   ],
+   "tris": {
+    "far": 1804,
+    "near": 1804
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_-2_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    -1
+   ],
+   "tris": {
+    "far": 478,
+    "near": 478
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_-1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_-1_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    0
+   ],
+   "tris": {
+    "far": 502,
+    "near": 502
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_0_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    1
+   ],
+   "tris": {
+    "far": 830,
+    "near": 830
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_1_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    2
+   ],
+   "tris": {
+    "far": 1630,
+    "near": 1630
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_2_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    3
+   ],
+   "tris": {
+    "far": 1616,
+    "near": 1616
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_3_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    4
+   ],
+   "tris": {
+    "far": 346,
+    "near": 346
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_4_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    5
+   ],
+   "tris": {
+    "far": 276,
+    "near": 276
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_5_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_5_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    6
+   ],
+   "tris": {
+    "far": 298,
+    "near": 298
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_6_near.gltf"
+  },
+  {
+   "cell": [
+    -2,
+    7
+   ],
+   "tris": {
+    "far": 208,
+    "near": 208
+   },
+   "far": "res://assets/art/synth/city_8148/c_-2_7_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-2_7_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    -3
+   ],
+   "tris": {
+    "far": 1540,
+    "near": 1540
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_-3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_-3_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    -2
+   ],
+   "tris": {
+    "far": 1016,
+    "near": 1016
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_-2_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    -1
+   ],
+   "tris": {
+    "far": 230,
+    "near": 230
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_-1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_-1_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    2
+   ],
+   "tris": {
+    "far": 66,
+    "near": 758
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_2_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    3
+   ],
+   "tris": {
+    "far": 1810,
+    "near": 1810
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_3_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    4
+   ],
+   "tris": {
+    "far": 1584,
+    "near": 1584
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_4_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    5
+   ],
+   "tris": {
+    "far": 938,
+    "near": 938
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_5_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_5_near.gltf"
+  },
+  {
+   "cell": [
+    -1,
+    6
+   ],
+   "tris": {
+    "far": 2556,
+    "near": 2556
+   },
+   "far": "res://assets/art/synth/city_8148/c_-1_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_-1_6_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    -1
+   ],
+   "tris": {
+    "far": 186,
+    "near": 186
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_-1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_-1_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    0
+   ],
+   "tris": {
+    "far": 1224,
+    "near": 18040
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_0_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    1
+   ],
+   "tris": {
+    "far": 1126,
+    "near": 14098
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_1_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    2
+   ],
+   "tris": {
+    "far": 1070,
+    "near": 11274
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_2_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    3
+   ],
+   "tris": {
+    "far": 696,
+    "near": 2338
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_3_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    4
+   ],
+   "tris": {
+    "far": 1096,
+    "near": 9438
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_4_near.gltf"
+  },
+  {
+   "cell": [
+    0,
+    6
+   ],
+   "tris": {
+    "far": 232,
+    "near": 232
+   },
+   "far": "res://assets/art/synth/city_8148/c_0_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_0_6_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    -2
+   ],
+   "tris": {
+    "far": 436,
+    "near": 436
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_-2_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    0
+   ],
+   "tris": {
+    "far": 1204,
+    "near": 15110
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_0_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    1
+   ],
+   "tris": {
+    "far": 876,
+    "near": 12974
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_1_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    2
+   ],
+   "tris": {
+    "far": 1092,
+    "near": 11554
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_2_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    3
+   ],
+   "tris": {
+    "far": 910,
+    "near": 4944
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_3_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    4
+   ],
+   "tris": {
+    "far": 1186,
+    "near": 8214
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_4_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    6
+   ],
+   "tris": {
+    "far": 412,
+    "near": 412
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_6_near.gltf"
+  },
+  {
+   "cell": [
+    1,
+    7
+   ],
+   "tris": {
+    "far": 308,
+    "near": 308
+   },
+   "far": "res://assets/art/synth/city_8148/c_1_7_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_1_7_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    -2
+   ],
+   "tris": {
+    "far": 230,
+    "near": 230
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_-2_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    0
+   ],
+   "tris": {
+    "far": 780,
+    "near": 14778
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_0_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    1
+   ],
+   "tris": {
+    "far": 1056,
+    "near": 16170
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_1_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    2
+   ],
+   "tris": {
+    "far": 846,
+    "near": 3756
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_2_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    3
+   ],
+   "tris": {
+    "far": 1148,
+    "near": 10140
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_3_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    4
+   ],
+   "tris": {
+    "far": 1074,
+    "near": 4554
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_4_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    5
+   ],
+   "tris": {
+    "far": 1834,
+    "near": 1834
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_5_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_5_near.gltf"
+  },
+  {
+   "cell": [
+    2,
+    6
+   ],
+   "tris": {
+    "far": 208,
+    "near": 208
+   },
+   "far": "res://assets/art/synth/city_8148/c_2_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_2_6_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    -3
+   ],
+   "tris": {
+    "far": 1586,
+    "near": 1586
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_-3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_-3_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    -2
+   ],
+   "tris": {
+    "far": 284,
+    "near": 284
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_-2_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    0
+   ],
+   "tris": {
+    "far": 1042,
+    "near": 39250
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_0_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    1
+   ],
+   "tris": {
+    "far": 1426,
+    "near": 14748
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_1_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    2
+   ],
+   "tris": {
+    "far": 792,
+    "near": 3502
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_2_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    3
+   ],
+   "tris": {
+    "far": 854,
+    "near": 3888
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_3_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    4
+   ],
+   "tris": {
+    "far": 1010,
+    "near": 3926
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_4_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    5
+   ],
+   "tris": {
+    "far": 356,
+    "near": 356
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_5_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_5_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    6
+   ],
+   "tris": {
+    "far": 1050,
+    "near": 1050
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_6_near.gltf"
+  },
+  {
+   "cell": [
+    3,
+    7
+   ],
+   "tris": {
+    "far": 1232,
+    "near": 1232
+   },
+   "far": "res://assets/art/synth/city_8148/c_3_7_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_3_7_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    -3
+   ],
+   "tris": {
+    "far": 436,
+    "near": 436
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_-3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_-3_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    0
+   ],
+   "tris": {
+    "far": 1242,
+    "near": 18562
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_0_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    1
+   ],
+   "tris": {
+    "far": 1194,
+    "near": 38088
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_1_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    2
+   ],
+   "tris": {
+    "far": 562,
+    "near": 26404
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_2_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    3
+   ],
+   "tris": {
+    "far": 1860,
+    "near": 45522
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_3_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    4
+   ],
+   "tris": {
+    "far": 1556,
+    "near": 23188
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_4_near.gltf"
+  },
+  {
+   "cell": [
+    4,
+    7
+   ],
+   "tris": {
+    "far": 320,
+    "near": 320
+   },
+   "far": "res://assets/art/synth/city_8148/c_4_7_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_4_7_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    -3
+   ],
+   "tris": {
+    "far": 310,
+    "near": 310
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_-3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_-3_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    -2
+   ],
+   "tris": {
+    "far": 276,
+    "near": 276
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_-2_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    -1
+   ],
+   "tris": {
+    "far": 1720,
+    "near": 1720
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_-1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_-1_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    0
+   ],
+   "tris": {
+    "far": 150,
+    "near": 150
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_0_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_0_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    1
+   ],
+   "tris": {
+    "far": 344,
+    "near": 410
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_1_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    2
+   ],
+   "tris": {
+    "near": 160
+   },
+   "near": "res://assets/art/synth/city_8148/c_5_2_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    3
+   ],
+   "tris": {
+    "near": 60
+   },
+   "near": "res://assets/art/synth/city_8148/c_5_3_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    4
+   ],
+   "tris": {
+    "far": 1310,
+    "near": 1320
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_4_near.gltf"
+  },
+  {
+   "cell": [
+    5,
+    6
+   ],
+   "tris": {
+    "far": 1856,
+    "near": 1856
+   },
+   "far": "res://assets/art/synth/city_8148/c_5_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_5_6_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    1
+   ],
+   "tris": {
+    "far": 252,
+    "near": 252
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_1_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_1_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    2
+   ],
+   "tris": {
+    "far": 2142,
+    "near": 2142
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_2_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    3
+   ],
+   "tris": {
+    "far": 186,
+    "near": 186
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_3_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    4
+   ],
+   "tris": {
+    "far": 410,
+    "near": 410
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_4_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_4_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    5
+   ],
+   "tris": {
+    "far": 1146,
+    "near": 1146
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_5_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_5_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    6
+   ],
+   "tris": {
+    "far": 1902,
+    "near": 1902
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_6_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_6_near.gltf"
+  },
+  {
+   "cell": [
+    6,
+    7
+   ],
+   "tris": {
+    "far": 1072,
+    "near": 1072
+   },
+   "far": "res://assets/art/synth/city_8148/c_6_7_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_6_7_near.gltf"
+  },
+  {
+   "cell": [
+    7,
+    -3
+   ],
+   "tris": {
+    "far": 208,
+    "near": 208
+   },
+   "far": "res://assets/art/synth/city_8148/c_7_-3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_7_-3_near.gltf"
+  },
+  {
+   "cell": [
+    7,
+    -2
+   ],
+   "tris": {
+    "far": 1026,
+    "near": 1026
+   },
+   "far": "res://assets/art/synth/city_8148/c_7_-2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_7_-2_near.gltf"
+  },
+  {
+   "cell": [
+    7,
+    2
+   ],
+   "tris": {
+    "far": 1516,
+    "near": 1516
+   },
+   "far": "res://assets/art/synth/city_8148/c_7_2_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_7_2_near.gltf"
+  },
+  {
+   "cell": [
+    7,
+    3
+   ],
+   "tris": {
+    "far": 502,
+    "near": 502
+   },
+   "far": "res://assets/art/synth/city_8148/c_7_3_far.gltf",
+   "near": "res://assets/art/synth/city_8148/c_7_3_near.gltf"
+  }
+ ],
+ "materials": {
+  "x_metal": "res://assets/art/synth/mat/metal.tres",
+  "x_concrete": "res://assets/art/synth/mat/concrete.tres",
+  "x_panel": "res://assets/art/synth/mat/panel.tres",
+  "x_roof": "res://assets/art/synth/mat/roof.tres",
+  "x_trim": "res://assets/art/synth/mat/trim.tres",
+  "x_win_glass": "res://assets/art/synth/mat/win_glass.tres",
+  "x_win_punch": "res://assets/art/synth/mat/win_punch.tres",
+  "x_neon": "res://assets/art/synth/mat/neon.tres",
+  "x_signs": "res://assets/art/synth/mat/signs.tres",
+  "x_chevron": "res://assets/art/synth/mat/chevron.tres"
+ },
+ "replaces": {
+  "kinds": [
+   "block",
+   "extrude",
+   "cyl",
+   "windows",
+   "deco"
+  ],
+  "band": -1,
+  "surfaces": [
+   "concrete",
+   "plates"
+  ]
+ },
+ "lights": [],
+ "stats": {
+  "near_tris": 424490,
+  "far_tris": 75964,
+  "materials": 10,
+  "route_tops_bad": 0,
+  "proud_near_route": 0
+ },
+ "source": "tools/blender/art_synth/build_city.py"
+}

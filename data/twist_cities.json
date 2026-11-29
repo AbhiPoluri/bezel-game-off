@@ -1,0 +1,32 @@
+{
+  "tiny": [
+    "res://data/maps/city_9197_gear.json",
+    "res://data/maps/city_9726_gear.json",
+    "res://data/maps/city_9145_gear.json",
+    "res://data/maps/city_10161_gear.json",
+    "res://data/maps/city_9946_gear.json",
+    "res://data/maps/city_8906_gear.json",
+    "res://data/maps/city_8545_gear.json",
+    "res://data/maps/city_10297_gear.json"
+  ],
+  "ice": [
+    "res://data/maps/city_10245_gear.json",
+    "res://data/maps/city_9669_gear.json",
+    "res://data/maps/city_8352_gear.json",
+    "res://data/maps/city_8409_gear.json",
+    "res://data/maps/city_9256_gear.json",
+    "res://data/maps/city_8216_gear.json",
+    "res://data/maps/city_8960_gear.json",
+    "res://data/maps/city_9696_gear.json"
+  ],
+  "blackout": [
+    "res://data/maps/city_9948_gear.json",
+    "res://data/maps/city_8631_gear.json",
+    "res://data/maps/city_10111_gear.json",
+    "res://data/maps/city_8379_gear.json",
+    "res://data/maps/city_8851_gear.json",
+    "res://data/maps/city_8908_gear.json",
+    "res://data/maps/city_9587_gear.json",
+    "res://data/maps/city_9535_gear.json"
+  ]
+}

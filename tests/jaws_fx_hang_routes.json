@@ -1,0 +1,149 @@
+{
+ "fast": [
+  [
+   -77.0,
+   0,
+   -3.0,
+   {}
+  ],
+  [
+   -60.0,
+   0,
+   -3.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   -40.0,
+   0,
+   -3.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   -26.0,
+   0,
+   -3.0,
+   {
+    "gear": 1
+   }
+  ],
+  [
+   -13.0,
+   0.0,
+   -3.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   -1.0,
+   0.0,
+   -3.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   8.0,
+   0.0,
+   -3.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   18.0,
+   0.0,
+   -3.0,
+   {
+    "gear": 2,
+    "piece": "0"
+   }
+  ],
+  [
+   40.0,
+   0,
+   -3.0,
+   {}
+  ],
+  [
+   43.0,
+   0,
+   -3.0,
+   {}
+  ]
+ ],
+ "safe": [
+  [
+   -77.0,
+   0,
+   -3.0,
+   {}
+  ],
+  [
+   -30.0,
+   0,
+   -3.0,
+   {}
+  ],
+  [
+   -8.0,
+   0,
+   17.5,
+   {}
+  ],
+  [
+   -0.5,
+   0,
+   17.5,
+   {}
+  ],
+  [
+   15.0,
+   0,
+   17.5,
+   {}
+  ],
+  [
+   18.0,
+   0,
+   17.5,
+   {}
+  ],
+  [
+   22.0,
+   0,
+   -3.0,
+   {}
+  ],
+  [
+   43.0,
+   0,
+   -3.0,
+   {}
+  ]
+ ],
+ "_meta": {
+  "auto_up": true,
+  "pieces": [
+   {
+    "k": 0,
+    "kind": "jaws",
+    "variant": "hang",
+    "active": 2,
+    "arrival": 1,
+    "intent": {
+     "entry": "A fast roof run at a 16 m street, too wide for any jump; two steel leaves hang down the facing walls; their Rush ghosts meet across the street.",
+     "decision": "You arrive in Drift: carry top speed and turn up to Rush 12 m before the lip (14.7 m/s at the lip). Lose speed and the upshift won't go.",
+     "hero": "Both leaves swing up out of the street and slam shut under you at 15 m/s."
+    }
+   }
+  ]
+ }
+}

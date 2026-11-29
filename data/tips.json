@@ -1,0 +1,137 @@
+{
+  "_note": "Dispatch's onboarding (owner: 'in your face with arrows, and pause the game'). Each tip freezes the game the first time you reach it: a card with the move, its key, and an arrow at the obstacle (the trigger's aim point). Pressing the key resumes, and the press counts. Shown once ever (user://tips.json). Cadence's firmware, blind to your escape; the bezel tips forbid what they teach. Owner, 2026-11-14: only the core: shifting (with its speed rule) and wall-running; minor tech (wall jump, slide jump, perfect landing) gets no card. Owner, 2026-11-14: plain language a new player can map to the screen (no 'licences', 'lanes', 'bleed'); the watch's four bands are called gears. {next}, {next_speed} and {cur} are filled in from the current gear.",
+  "move": {
+    "title": "RUN",
+    "text": "Onboarding resumed. Proceed on foot.",
+    "keys": [
+      "W"
+    ],
+    "action": "move_forward"
+  },
+  "vault": {
+    "title": "VAULT",
+    "text": "Run straight at a low obstacle and you'll hop over it.",
+    "keys": [
+      "W"
+    ],
+    "action": "move_forward"
+  },
+  "jump": {
+    "title": "JUMP",
+    "text": "Jump at the edge to clear the gap.",
+    "keys": [
+      "Space"
+    ],
+    "action": "jump"
+  },
+  "climb": {
+    "title": "CLIMB",
+    "text": "Hold Space against the wall to climb it. Press it again at the top to pull yourself over.",
+    "keys": [
+      "Space"
+    ],
+    "hold": true,
+    "action": "jump"
+  },
+  "wallrun": {
+    "title": "WALL-RUN",
+    "text": "Jump next to a wall while running alongside it and you'll run along the wall. You stay on while you keep your speed. Jump again to leave.",
+    "keys": [
+      "Space"
+    ],
+    "action": "jump"
+  },
+  "slide": {
+    "title": "SLIDE",
+    "text": "Hold Ctrl going downhill to slide and pick up speed.",
+    "keys": [
+      "Ctrl",
+      "C"
+    ],
+    "hold": true,
+    "action": "crouch"
+  },
+  "bands": {
+    "title": "GEARS",
+    "text": "Your watch has four gears, one per colour. Coloured platforms are only solid in their own gear; the outlined ones are what you'd fall through right now. Higher gears need more speed: go fast enough, then shift up.",
+    "keys": [
+      "W"
+    ],
+    "action": "move_forward",
+    "graphic": "bands"
+  },
+  "shift_up": {
+    "title": "SHIFT UP TO {next}",
+    "text": "You're over {next_speed} m/s, fast enough for {next} (the screen edges glitch to warn you). Press E: {next} platforms turn solid.",
+    "keys": [
+      "E",
+      "Scroll up"
+    ],
+    "action": "shift_up",
+    "graphic": "bands"
+  },
+  "shift_down": {
+    "title": "SHIFT DOWN TO {prev}",
+    "text": "The pad ahead is {prev}. Press Q in the air to drop into {prev}: shifting down works at any speed and keeps your speed.",
+    "keys": [
+      "Q",
+      "Scroll down"
+    ],
+    "action": "shift_down",
+    "graphic": "bands"
+  },
+  "pop": {
+    "title": "PHASE POP",
+    "text": "Shift down while you're inside a ghost block and it throws you up on top. Shifting down is free at any speed. Then hold Space to climb the rest.",
+    "keys": [
+      "Q",
+      "Scroll down"
+    ],
+    "action": "shift_down"
+  },
+  "air_up": {
+    "title": "SHIFT UP IN THE AIR",
+    "text": "The ledge across is {next}. Jump, then press E in the air while you're over {next_speed} m/s, and you'll land on it.",
+    "keys": [
+      "Space"
+    ],
+    "action": "jump",
+    "graphic": "bands"
+  },
+  "train": {
+    "title": "TRAINS",
+    "text": "Trains run this line and they don't stop. When the lamps on the wall turn red, one is coming at you: get into an alcove, or get up on the catwalk above the track.",
+    "keys": [
+      "W"
+    ],
+    "action": "move_forward"
+  },
+  "licensed": {
+    "title": "LICENSED TRAINS",
+    "text": "Every train runs in one gear: its colour. It can only hit you while you're in that gear; in any other gear it passes through you. Shifting down is free, but shifting up to dodge needs the speed for it.",
+    "keys": [
+      "W"
+    ],
+    "action": "move_forward",
+    "graphic": "bands"
+  },
+  "shaft": {
+    "title": "THE SHAFT",
+    "text": "The shutter is solid in Still: hit it in Drift. Two panels are missing on the way down: the first is only there in Drift, the second only in Rush. You land on the Rush express's track, so shift down the moment you land.",
+    "keys": [
+      "E",
+      "Scroll up"
+    ],
+    "action": "shift_up",
+    "graphic": "bands"
+  },
+  "switch": {
+    "title": "THE THROAT",
+    "text": "Line 2's switch follows your gear. In Still it sends trains west, to the depot; in any higher gear, north, to the relay. Watch the lit lamp over each branch. Cross where the trains aren't going.",
+    "keys": [
+      "W"
+    ],
+    "action": "move_forward",
+    "graphic": "bands"
+  }
+}

@@ -1,0 +1,109 @@
+{
+ "version": 1,
+ "name": "CCTV Camera",
+ "kind": "prop",
+ "seed": 5,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 120,
+  "budget": 600,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "mount",
+   "shape": "box",
+   "size": [
+    0.12,
+    0.16,
+    0.06
+   ],
+   "position": [
+    0,
+    0,
+    0.03
+   ],
+   "color": "#363c47"
+  },
+  {
+   "name": "arm",
+   "shape": "limb",
+   "from": [
+    0,
+    0,
+    0.05
+   ],
+   "to": [
+    0,
+    -0.06,
+    0.22
+   ],
+   "radius": 0.025,
+   "color": "#363c47"
+  },
+  {
+   "name": "body",
+   "shape": "box",
+   "size": [
+    0.13,
+    0.12,
+    0.3
+   ],
+   "position": [
+    0,
+    -0.1,
+    0.32
+   ],
+   "color": "#d5d3cc",
+   "bevel": 0.03,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.3, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.7); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }",
+   "rotation": [
+    -15,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hood",
+   "shape": "box",
+   "size": [
+    0.16,
+    0.03,
+    0.34
+   ],
+   "position": [
+    0,
+    -0.03,
+    0.34
+   ],
+   "color": "#bfbdb6",
+   "rotation": [
+    -15,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "led",
+   "shape": "box",
+   "size": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "position": [
+    0.04,
+    -0.07,
+    0.47
+   ],
+   "color": "#ff2a1a",
+   "material": {
+    "emissive": "#ff2a1a",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  }
+ ]
+}

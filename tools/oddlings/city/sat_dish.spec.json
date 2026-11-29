@@ -1,0 +1,227 @@
+{
+ "version": 1,
+ "name": "Satellite Dish",
+ "kind": "prop",
+ "seed": 153,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 192,
+  "budget": 4000,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "ballast",
+   "shape": "box",
+   "size": [
+    1.0,
+    0.25,
+    1.0
+   ],
+   "position": [
+    0,
+    0.125,
+    0
+   ],
+   "color": "#77746e",
+   "bevel": 0.02,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const n = s.fbm(u * 2, v * 2, 7, 4); const streak = s.fbm(u * 6, v * 0.4, 2, 3); const pit = s.speckle(u, v, z * size[2], 40, 0.25); let c = s.shade(base, 0.85 + n * 0.15 - s.step(0.5, 0.8, streak) * 0.18); return { color: c, bump: -pit * 0.002 + n * 0.003, roughness: 0.95 }"
+  },
+  {
+   "name": "post",
+   "shape": "cylinder",
+   "size": [
+    0.14,
+    1.2,
+    0.14
+   ],
+   "position": [
+    0,
+    0.8,
+    0
+   ],
+   "color": "#363c47",
+   "detail": 16,
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "yoke",
+   "shape": "box",
+   "size": [
+    0.3,
+    0.2,
+    0.25
+   ],
+   "position": [
+    0,
+    1.45,
+    0
+   ],
+   "color": "#363c47",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.2, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.3); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "mount",
+   "shape": "limb",
+   "from": [
+    0,
+    1.5,
+    0.0
+   ],
+   "to": [
+    0,
+    1.8,
+    0.14
+   ],
+   "radius": 0.06,
+   "color": "#363c47"
+  },
+  {
+   "name": "dish",
+   "shape": "lathe",
+   "size": [
+    1.7,
+    0.42,
+    1.7
+   ],
+   "position": [
+    0,
+    1.95,
+    0.35
+   ],
+   "rotation": [
+    55,
+    0,
+    0
+   ],
+   "color": "#c9c6bd",
+   "detail": 24,
+   "profile": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.2,
+     0.01
+    ],
+    [
+     0.5,
+     0.06
+    ],
+    [
+     0.75,
+     0.2
+    ],
+    [
+     0.95,
+     0.45
+    ],
+    [
+     1.0,
+     0.55
+    ],
+    [
+     0.97,
+     0.6
+    ],
+    [
+     0.0,
+     0.08
+    ]
+   ],
+   "paint": "const r = M.sqrt(x * x + z * z); const ring = s.stripes(r * size[0], 0.12, 0.92); const g = s.fbm(x * 8, y * 8, z * 8, 3); let c = s.shade(base, 0.8 + ring * 0.1 - g * 0.25); c = s.blend(c, s.rgb('#3a352c'), s.step(0.55, 0.85, g + 0.2)); return { color: c, bump: (1 - ring) * 0.003, roughness: 0.7 }"
+  },
+  {
+   "name": "feed_arm",
+   "shape": "limb",
+   "from": [
+    0,
+    2.0,
+    0.42
+   ],
+   "to": [
+    0,
+    2.38,
+    0.96
+   ],
+   "radius": 0.022,
+   "color": "#5d6573"
+  },
+  {
+   "name": "feed_strut_0",
+   "shape": "limb",
+   "from": [
+    0.62,
+    2.16,
+    0.32
+   ],
+   "to": [
+    0,
+    2.36,
+    0.93
+   ],
+   "radius": 0.012,
+   "color": "#5d6573"
+  },
+  {
+   "name": "feed_strut_1",
+   "shape": "limb",
+   "from": [
+    -0.62,
+    2.16,
+    0.32
+   ],
+   "to": [
+    0,
+    2.36,
+    0.93
+   ],
+   "radius": 0.012,
+   "color": "#5d6573"
+  },
+  {
+   "name": "lnb",
+   "shape": "cylinder",
+   "size": [
+    0.1,
+    0.16,
+    0.1
+   ],
+   "position": [
+    0,
+    2.4,
+    0.99
+   ],
+   "color": "#363c47",
+   "detail": 12,
+   "rotation": [
+    55,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "tip_lamp",
+   "shape": "box",
+   "size": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "position": [
+    0,
+    2.47,
+    1.08
+   ],
+   "color": "#ff2a1a",
+   "material": {
+    "emissive": "#ff2a1a",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  }
+ ]
+}

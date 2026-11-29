@@ -1,0 +1,547 @@
+{
+ "version": 1,
+ "name": "Relay Cabinet",
+ "kind": "prop",
+ "seed": 794,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 224,
+  "budget": 4000,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "plinth",
+   "shape": "box",
+   "size": [
+    1.6,
+    0.15,
+    1.0
+   ],
+   "position": [
+    0,
+    0.075,
+    0
+   ],
+   "color": "#77746e",
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const n = s.fbm(u * 2, v * 2, 7, 4); const streak = s.fbm(u * 6, v * 0.4, 2, 3); const pit = s.speckle(u, v, z * size[2], 40, 0.25); let c = s.shade(base, 0.85 + n * 0.15 - s.step(0.5, 0.8, streak) * 0.18); return { color: c, bump: -pit * 0.002 + n * 0.003, roughness: 0.95 }"
+  },
+  {
+   "name": "rack",
+   "shape": "box",
+   "size": [
+    1.4,
+    2.6,
+    0.9
+   ],
+   "position": [
+    0,
+    1.45,
+    0
+   ],
+   "color": "#2a2e36",
+   "bevel": 0.02,
+   "paint": "const u = x * size[0] + z * size[2]; const v = y * size[1]; const t = s.tiles(u, v, 0.45, 0.012); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 7, 0.9)); const streak = s.step(0.45, 0.75, s.fbm(u * 9, v * 0.35, 1, 3)); const grime = s.step(-0.2, 0.5, -y) * 0.5 + streak * 0.22; let c = s.shade(base, 0.82 + t.r * 0.22); c = s.blend(c, s.rgb('#1b1814'), grime * 0.6); c = s.blend(c, s.rgb('#9aa0a8'), w * 0.5); return { color: c, bump: t.m * 0.004 - w * 0.001, roughness: 0.55 + grime * 0.35 - w * 0.2, metalness: w * 0.6 }"
+  },
+  {
+   "name": "blade_0",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    0.55,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_1",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    0.77,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_2",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    0.99,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_3",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    1.21,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_4",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    1.4300000000000002,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_5",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    1.6500000000000001,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_6",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    1.87,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "blade_7",
+   "shape": "box",
+   "size": [
+    1.2,
+    0.16,
+    0.04
+   ],
+   "position": [
+    0,
+    2.09,
+    0.46
+   ],
+   "color": "#1a1c21",
+   "paint": "const st = s.stripes(x * size[0], 0.05, 0.5); return { color: s.shade(base, 0.8 + st * 0.3), bump: st * 0.004, roughness: 0.5 }"
+  },
+  {
+   "name": "led_0",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.5,
+    0.55,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_1",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.38,
+    0.55,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_2",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.26,
+    0.55,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_3",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.14,
+    0.55,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_4",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.5,
+    1.21,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_5",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.38,
+    1.21,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_6",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.26,
+    1.21,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_7",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.14,
+    1.21,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_8",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.5,
+    1.87,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_9",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.38,
+    1.87,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_10",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.26,
+    1.87,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "led_11",
+   "shape": "box",
+   "size": [
+    0.03,
+    0.03,
+    0.02
+   ],
+   "position": [
+    -0.14,
+    1.87,
+    0.485
+   ],
+   "color": "#bfe0ff",
+   "material": {
+    "emissive": "#bfe0ff",
+    "emissiveStrength": 5,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "key_bay",
+   "shape": "box",
+   "size": [
+    0.6,
+    0.35,
+    0.05
+   ],
+   "position": [
+    0,
+    2.4,
+    0.47
+   ],
+   "color": "#16171a"
+  },
+  {
+   "name": "key",
+   "shape": "box",
+   "size": [
+    0.4,
+    0.12,
+    0.06
+   ],
+   "position": [
+    0,
+    2.4,
+    0.49
+   ],
+   "color": "#e01a2b",
+   "material": {
+    "emissive": "#e01a2b",
+    "emissiveStrength": 7,
+    "roughness": 0.3
+   }
+  },
+  {
+   "name": "crown",
+   "shape": "box",
+   "size": [
+    1.44,
+    0.1,
+    0.94
+   ],
+   "position": [
+    0,
+    2.8,
+    0
+   ],
+   "color": "#5d6573",
+   "paint": "const v = y * size[1]; const n = s.fbm(x * 40, v * 400, z * 40, 2); const w = s.step(0.55, 0.85, s.worn(x * size[0], y * size[1], z * size[2], 8, 0.7)); return { color: s.shade(base, 0.85 + n * 0.25 - w * 0.1), roughness: 0.35 + n * 0.2, metalness: 0.85 }"
+  },
+  {
+   "name": "trunk_0",
+   "shape": "limb",
+   "from": [
+    -0.5,
+    2.85,
+    -0.2
+   ],
+   "to": [
+    -0.5,
+    4.2,
+    -0.6
+   ],
+   "radius": 0.06,
+   "color": "#16171a",
+   "via": [
+    -0.5,
+    3.6,
+    -0.1
+   ]
+  },
+  {
+   "name": "trunk_1",
+   "shape": "limb",
+   "from": [
+    0.0,
+    2.85,
+    -0.2
+   ],
+   "to": [
+    0.0,
+    4.2,
+    -0.6
+   ],
+   "radius": 0.06,
+   "color": "#16171a",
+   "via": [
+    0.0,
+    3.6,
+    -0.1
+   ]
+  },
+  {
+   "name": "trunk_2",
+   "shape": "limb",
+   "from": [
+    0.5,
+    2.85,
+    -0.2
+   ],
+   "to": [
+    0.5,
+    4.2,
+    -0.6
+   ],
+   "radius": 0.06,
+   "color": "#16171a",
+   "via": [
+    0.5,
+    3.6,
+    -0.1
+   ]
+  },
+  {
+   "name": "label",
+   "shape": "box",
+   "size": [
+    0.5,
+    0.12,
+    0.02
+   ],
+   "position": [
+    0.35,
+    2.68,
+    0.47
+   ],
+   "color": "#c9c6bd",
+   "paint": "const g = s.tiles(x * size[0], y * size[1], 0.05, 0.02); return { color: g.r > 0.5 && M.abs(y) < 0.3 ? s.rgb('#1b1b1b') : base }"
+  }
+ ]
+}

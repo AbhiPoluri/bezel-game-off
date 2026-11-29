@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://shaders/synth/synth_windows.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/tex/concrete_c.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/tex/concrete_n.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://assets/art/synth/city_8148/neon_field.png" id="4"]
+
+[resource]
+resource_name = "x_win_punch"
+shader = ExtResource("1")
+shader_parameter/wall_tex = ExtResource("2")
+shader_parameter/wall_normal = ExtResource("3")
+shader_parameter/neon_field = ExtResource("4")
+shader_parameter/field_rect = Vector4(-40, -40, 560, 560)
+shader_parameter/field_y = Vector2(-20, 120)
+shader_parameter/style = 1
+shader_parameter/bay = 1.4
+shader_parameter/floor_h = 3.1
+shader_parameter/lit = 0.26
+shader_parameter/energy = 1.6
+shader_parameter/wall_tile = Vector2(4.0, 4.0)

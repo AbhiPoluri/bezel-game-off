@@ -1,0 +1,209 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_level"]
+[ext_resource type="Script" path="res://scripts/dims/dim_layer.gd" id="2_dl"]
+[ext_resource type="Script" path="res://scripts/trigger.gd" id="3_tr"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="4_pl"]
+[ext_resource type="Script" path="res://scripts/signage/recall_notice.gd" id="9_rn"]
+
+[node name="DemoLevel" type="Node3D"]
+script = ExtResource("1_level")
+kill_y = -39.3
+look = "city"
+story = "res://data/story/route1.json"
+
+[node name="Common" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = -1
+
+[node name="start_deck" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -0.5, -11.5)
+size = Vector3(10, 1, 39)
+
+[node name="vault_box" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 0.4, -10)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="vault_box_2" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 0.4, -18)
+size = Vector3(8, 0.8, 0.6)
+
+[node name="climb_wall" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 1.5, -31.5)
+size = Vector3(10, 3, 1)
+
+[node name="upper_deck" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 2.5, -39.5)
+size = Vector3(10, 1, 17)
+
+[node name="run_wall" type="CSGBox3D" parent="Common"]
+position = Vector3(5, 2, -54)
+size = Vector3(1, 8, 22)
+
+[node name="far_deck" type="CSGBox3D" parent="Common"]
+position = Vector3(0, 2.5, -65.5)
+size = Vector3(10, 1, 11)
+
+[node name="slide_ramp" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -1.2088, -88.396)
+rotation = Vector3(-0.2094, 0, 0)
+size = Vector3(10, 1, 35.7819)
+
+[node name="island" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -4.9395, -127)
+size = Vector3(10, 1, 18)
+
+[node name="chain_wall_r" type="CSGBox3D" parent="Common"]
+position = Vector3(5, -2.4395, -140)
+size = Vector3(1, 8, 24)
+
+[node name="chain_pad" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -4.9395, -153)
+size = Vector3(10, 1, 10)
+
+[node name="chain_wall_l" type="CSGBox3D" parent="Common"]
+position = Vector3(-5, -2.4395, -161.5)
+size = Vector3(1, 8, 21)
+
+[node name="walls_deck" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -4.9395, -175)
+size = Vector3(10, 1, 10)
+
+[node name="rush_ramp" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -13.3252, -207.3538)
+rotation = Vector3(-0.2967, 0, 0)
+size = Vector3(14, 1, 57.513)
+
+[node name="runout" type="CSGBox3D" parent="Common"]
+position = Vector3(0, -21.7547, -267.5)
+size = Vector3(16, 1, 65)
+
+[node name="Still" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 0
+
+[node name="phase_wall" type="CSGBox3D" parent="Still"]
+position = Vector3(0, -16.2547, -247)
+size = Vector3(16, 10, 1)
+
+[node name="Drift" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 1
+
+[node name="drift_bridge" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -4.9395, -112)
+size = Vector3(6, 1, 12)
+
+[node name="phase_wall_2" type="CSGBox3D" parent="Drift"]
+position = Vector3(0, -16.2547, -247)
+size = Vector3(16, 10, 1)
+
+[node name="Rush" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 2
+
+[node name="drift_bridge_2" type="CSGBox3D" parent="Rush"]
+position = Vector3(0, -4.9395, -112)
+size = Vector3(6, 1, 12)
+
+[node name="Redline" type="Node3D" parent="."]
+script = ExtResource("2_dl")
+dim = 3
+
+[node name="Triggers" type="Node3D" parent="."]
+
+[node name="hint_start" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, 2)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(10, 4, 3)
+dim = -1
+message = "ROOFTOP RUN   ·   WASD run, SPACE jump   ·   run at low boxes to vault them"
+
+[node name="hint_climb" type="Node3D" parent="Triggers"]
+position = Vector3(0, 0, -24)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(10, 4, 3)
+dim = -1
+message = "HOLD SPACE at a wall to climb it   ·   tap SPACE near the top to pop over"
+
+[node name="cp_upper" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -38)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(8, 3, 3)
+dim = -1
+
+[node name="hint_wallrun" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -43)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(10, 4, 3)
+dim = -1
+message = "JUMP alongside the wall to WALL-RUN across   ·   SPACE to jump off it"
+
+[node name="cp_far" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -66)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(8, 3, 3)
+dim = -1
+
+[node name="hint_drift" type="Node3D" parent="Triggers"]
+position = Vector3(0, 3, -69)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(10, 4, 3)
+dim = -1
+message = "CROUCH to slide downhill   ·   past 10 m/s the watch bleeds: turn UP (E) into DRIFT   ·   the bridge is only there in Drift or faster"
+
+[node name="cp_island" type="Node3D" parent="Triggers"]
+position = Vector3(0, -4.4395, -126)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(8, 3, 3)
+dim = -1
+
+[node name="hint_walls" type="Node3D" parent="Triggers"]
+position = Vector3(0, -4.4395, -131)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(10, 4, 3)
+dim = -1
+message = "WALL-RUN the right wall to the pad, then the LEFT wall to the deck"
+
+[node name="cp_walls" type="Node3D" parent="Triggers"]
+position = Vector3(0, -4.4395, -175)
+script = ExtResource("3_tr")
+kind = "checkpoint"
+size = Vector3(8, 3, 3)
+dim = -1
+
+[node name="hint_rush" type="Node3D" parent="Triggers"]
+position = Vector3(0, -4.4395, -178)
+script = ExtResource("3_tr")
+kind = "hint"
+size = Vector3(10, 4, 3)
+dim = -1
+message = "SLIDE the long ramp   ·   bleeding again? turn UP into RUSH   ·   the wall ahead isn't there in Rush   ·   Q turns down any time"
+
+[node name="secret_redline" type="Node3D" parent="Triggers"]
+position = Vector3(0, -21.2547, -238)
+script = ExtResource("3_tr")
+kind = "secret"
+size = Vector3(3, 3, 3)
+dim = 3
+
+[node name="goal" type="Node3D" parent="Triggers"]
+position = Vector3(0, -21.2547, -290)
+script = ExtResource("3_tr")
+kind = "goal"
+size = Vector3(6, 6, 2)
+dim = -1
+
+[node name="Spawn" type="Marker3D" parent="."]
+position = Vector3(0, 0.05, 5)
+
+[node name="Player" parent="." instance=ExtResource("4_pl")]
+position = Vector3(0, 0.05, 5)

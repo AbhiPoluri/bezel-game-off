@@ -1,0 +1,648 @@
+{
+ "style": "noir",
+ "generator": "tools/blender/art_noir/build_city.py",
+ "chunks": [
+  {
+   "cell": [
+    -1,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_-1_2_near.glb",
+   "near_tris": 10,
+   "far": "res://assets/art/noir/city_8148/chunk_-1_2_far.glb",
+   "far_tris": 10
+  },
+  {
+   "cell": [
+    0,
+    0
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_0_0_near.glb",
+   "near_tris": 6442,
+   "far": "res://assets/art/noir/city_8148/chunk_0_0_far.glb",
+   "far_tris": 658
+  },
+  {
+   "cell": [
+    0,
+    1
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_0_1_near.glb",
+   "near_tris": 5396,
+   "far": "res://assets/art/noir/city_8148/chunk_0_1_far.glb",
+   "far_tris": 1524
+  },
+  {
+   "cell": [
+    0,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_0_2_near.glb",
+   "near_tris": 3936,
+   "far": "res://assets/art/noir/city_8148/chunk_0_2_far.glb",
+   "far_tris": 698
+  },
+  {
+   "cell": [
+    0,
+    3
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_0_3_near.glb",
+   "near_tris": 2200,
+   "far": "res://assets/art/noir/city_8148/chunk_0_3_far.glb",
+   "far_tris": 380
+  },
+  {
+   "cell": [
+    0,
+    4
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_0_4_near.glb",
+   "near_tris": 5818,
+   "far": "res://assets/art/noir/city_8148/chunk_0_4_far.glb",
+   "far_tris": 1558
+  },
+  {
+   "cell": [
+    1,
+    0
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_1_0_near.glb",
+   "near_tris": 5050,
+   "far": "res://assets/art/noir/city_8148/chunk_1_0_far.glb",
+   "far_tris": 406
+  },
+  {
+   "cell": [
+    1,
+    1
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_1_1_near.glb",
+   "near_tris": 3720,
+   "far": "res://assets/art/noir/city_8148/chunk_1_1_far.glb",
+   "far_tris": 1232
+  },
+  {
+   "cell": [
+    1,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_1_2_near.glb",
+   "near_tris": 6656,
+   "far": "res://assets/art/noir/city_8148/chunk_1_2_far.glb",
+   "far_tris": 702
+  },
+  {
+   "cell": [
+    1,
+    3
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_1_3_near.glb",
+   "near_tris": 4890,
+   "far": "res://assets/art/noir/city_8148/chunk_1_3_far.glb",
+   "far_tris": 770
+  },
+  {
+   "cell": [
+    1,
+    4
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_1_4_near.glb",
+   "near_tris": 5440,
+   "far": "res://assets/art/noir/city_8148/chunk_1_4_far.glb",
+   "far_tris": 872
+  },
+  {
+   "cell": [
+    2,
+    0
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_2_0_near.glb",
+   "near_tris": 3096,
+   "far": "res://assets/art/noir/city_8148/chunk_2_0_far.glb",
+   "far_tris": 410
+  },
+  {
+   "cell": [
+    2,
+    1
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_2_1_near.glb",
+   "near_tris": 4802,
+   "far": "res://assets/art/noir/city_8148/chunk_2_1_far.glb",
+   "far_tris": 762
+  },
+  {
+   "cell": [
+    2,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_2_2_near.glb",
+   "near_tris": 4072,
+   "far": "res://assets/art/noir/city_8148/chunk_2_2_far.glb",
+   "far_tris": 618
+  },
+  {
+   "cell": [
+    2,
+    3
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_2_3_near.glb",
+   "near_tris": 4554,
+   "far": "res://assets/art/noir/city_8148/chunk_2_3_far.glb",
+   "far_tris": 1396
+  },
+  {
+   "cell": [
+    2,
+    4
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_2_4_near.glb",
+   "near_tris": 4190,
+   "far": "res://assets/art/noir/city_8148/chunk_2_4_far.glb",
+   "far_tris": 718
+  },
+  {
+   "cell": [
+    3,
+    0
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_3_0_near.glb",
+   "near_tris": 18198,
+   "far": "res://assets/art/noir/city_8148/chunk_3_0_far.glb",
+   "far_tris": 412
+  },
+  {
+   "cell": [
+    3,
+    1
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_3_1_near.glb",
+   "near_tris": 21668,
+   "far": "res://assets/art/noir/city_8148/chunk_3_1_far.glb",
+   "far_tris": 838
+  },
+  {
+   "cell": [
+    3,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_3_2_near.glb",
+   "near_tris": 4282,
+   "far": "res://assets/art/noir/city_8148/chunk_3_2_far.glb",
+   "far_tris": 596
+  },
+  {
+   "cell": [
+    3,
+    3
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_3_3_near.glb",
+   "near_tris": 4040,
+   "far": "res://assets/art/noir/city_8148/chunk_3_3_far.glb",
+   "far_tris": 528
+  },
+  {
+   "cell": [
+    3,
+    4
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_3_4_near.glb",
+   "near_tris": 4518,
+   "far": "res://assets/art/noir/city_8148/chunk_3_4_far.glb",
+   "far_tris": 708
+  },
+  {
+   "cell": [
+    4,
+    0
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_4_0_near.glb",
+   "near_tris": 9226,
+   "far": "res://assets/art/noir/city_8148/chunk_4_0_far.glb",
+   "far_tris": 486
+  },
+  {
+   "cell": [
+    4,
+    1
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_4_1_near.glb",
+   "near_tris": 43102,
+   "far": "res://assets/art/noir/city_8148/chunk_4_1_far.glb",
+   "far_tris": 1452
+  },
+  {
+   "cell": [
+    4,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_4_2_near.glb",
+   "near_tris": 28494,
+   "far": "res://assets/art/noir/city_8148/chunk_4_2_far.glb",
+   "far_tris": 360
+  },
+  {
+   "cell": [
+    4,
+    3
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_4_3_near.glb",
+   "near_tris": 40928,
+   "far": "res://assets/art/noir/city_8148/chunk_4_3_far.glb",
+   "far_tris": 472
+  },
+  {
+   "cell": [
+    4,
+    4
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_4_4_near.glb",
+   "near_tris": 10588,
+   "far": "res://assets/art/noir/city_8148/chunk_4_4_far.glb",
+   "far_tris": 732
+  },
+  {
+   "cell": [
+    5,
+    1
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_5_1_near.glb",
+   "near_tris": 90
+  },
+  {
+   "cell": [
+    5,
+    2
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_5_2_near.glb",
+   "near_tris": 270
+  },
+  {
+   "cell": [
+    5,
+    3
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_5_3_near.glb",
+   "near_tris": 110
+  },
+  {
+   "cell": [
+    5,
+    4
+   ],
+   "near": "res://assets/art/noir/city_8148/chunk_5_4_near.glb",
+   "near_tris": 30
+  }
+ ],
+ "lod": {
+  "near_end": 230.0,
+  "far_begin": 230.0,
+  "margin": 6.0
+ },
+ "materials": {
+  "noir_brick_red": "res://assets/art/noir/materials/noir_brick_red.tres",
+  "noir_brick_dark": "res://assets/art/noir/materials/noir_brick_dark.tres",
+  "noir_stone": "res://assets/art/noir/materials/noir_stone.tres",
+  "noir_stucco": "res://assets/art/noir/materials/noir_stucco.tres",
+  "noir_roof": "res://assets/art/noir/materials/noir_roof.tres",
+  "noir_iron": "res://assets/art/noir/materials/noir_iron.tres",
+  "noir_emit": "res://assets/art/noir/materials/noir_emit.tres",
+  "noir_far": "res://assets/art/noir/materials/noir_far.tres"
+ },
+ "replaces": {
+  "kinds": [
+   "block",
+   "windows",
+   "deco"
+  ],
+  "band": -1,
+  "surfaces": [
+   "concrete"
+  ]
+ },
+ "look": "noir",
+ "lights": [
+  {
+   "pos": [
+    412.46,
+    37.0,
+    334.63
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    392.71,
+    45.6,
+    160.85
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    445.36,
+    36.6,
+    138.22
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    7.2,
+    79.93,
+    179.35
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    112.9,
+    84.83,
+    106.5
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    85.35,
+    59.51,
+    443.3
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    202.3,
+    56.09,
+    350.69
+   ],
+   "color": [
+    1.0,
+    0.72,
+    0.42
+   ],
+   "energy": 3.0,
+   "range": 26.0,
+   "far": true
+  },
+  {
+   "pos": [
+    481.27,
+    -9.09,
+    365.86
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    402.32,
+    -8.51,
+    241.65
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    401.3,
+    -5.66,
+    141.48
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    419.32,
+    -5.22,
+    334.63
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    452.46,
+    -9.13,
+    305.42
+   ],
+   "color": [
+    1.0,
+    0.195,
+    0.392
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    403.75,
+    -7.08,
+    305.38
+   ],
+   "color": [
+    1.0,
+    0.745,
+    0.392
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    456.88,
+    -9.32,
+    235.14
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    440.72,
+    -3.77,
+    199.65
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    441.78,
+    -6.18,
+    176.83
+   ],
+   "color": [
+    1.0,
+    0.745,
+    0.392
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    435.31,
+    -9.22,
+    152.9
+   ],
+   "color": [
+    1.0,
+    0.745,
+    0.392
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    445.36,
+    -9.25,
+    145.04
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    442.08,
+    -6.02,
+    101.81
+   ],
+   "color": [
+    1.0,
+    0.745,
+    0.392
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    438.06,
+    -7.38,
+    100.66
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    357.53,
+    -6.8,
+    51.76
+   ],
+   "color": [
+    1.0,
+    0.254,
+    0.023
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  },
+  {
+   "pos": [
+    338.96,
+    -5.68,
+    43.64
+   ],
+   "color": [
+    1.0,
+    0.195,
+    0.392
+   ],
+   "energy": 1.6,
+   "range": 9.0
+  }
+ ],
+ "tris": {
+  "near": 255816,
+  "far": 19298
+ },
+ "backdrop_shader": "res://shaders/noir/noir_backdrop.gdshader",
+ "backdrop_haze_gain": 1.15
+}

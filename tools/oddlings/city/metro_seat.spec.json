@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "name": "Metro Seat",
+ "kind": "prop",
+ "seed": 474,
+ "scale": 1,
+ "color": "#5d6573",
+ "surface": {
+  "blend": 0.012,
+  "detail": 160,
+  "budget": 800,
+  "crease": 40
+ },
+ "parts": [
+  {
+   "name": "pod",
+   "shape": "box",
+   "size": [
+    0.55,
+    0.45,
+    0.5
+   ],
+   "position": [
+    0,
+    0.225,
+    0
+   ],
+   "color": "#1fa3b5",
+   "bevel": 0.06,
+   "paint": "return { color: base, roughness: 0.35 }"
+  },
+  {
+   "name": "back",
+   "shape": "box",
+   "size": [
+    0.55,
+    0.45,
+    0.12
+   ],
+   "position": [
+    0,
+    0.62,
+    -0.2
+   ],
+   "color": "#1fa3b5",
+   "bevel": 0.05,
+   "paint": "return { color: base, roughness: 0.35 }"
+  }
+ ]
+}
